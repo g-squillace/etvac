@@ -30,6 +30,11 @@ site/
 
 ## Form di iscrizione (Formspree)
 
-Il form è collegato all'endpoint Formspree `https://formspree.io/f/mojzzgrw`.
-Le candidature arrivano alla casella configurata su Formspree (notifiche anche a info@etvac.it).
+Le iscrizioni all'edizione 2026 sono chiuse: il modulo e la call to action finale
+non sono più in pagina. La versione con le iscrizioni aperte è in
+`archive/index-2026-iscrizioni.html`, pronta da riusare l'anno prossimo
+(vedi `archive/README.md`).
+
+Il backend resta attivo: endpoint Formspree `https://formspree.io/f/mojzzgrw`,
+notifiche a info@etvac.it, function `netlify/functions/send-autoresponse.js`.
 Demo e testo del brano sono campi link (Drive / WeTransfer / SoundCloud).

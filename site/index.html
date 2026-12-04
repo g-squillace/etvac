@@ -296,15 +296,20 @@
           "url": "https://etvac.it/",
           "email": "info@etvac.it"
         },
-        "offers": {
-          "@type": "Offer",
-          "name": "Iscrizione al contest",
-          "price": "20.00",
-          "priceCurrency": "EUR",
-          "url": "https://etvac.it/#form",
-          "availability": "https://schema.org/InStock",
-          "validThrough": "2026-11-15T23:59:00+01:00"
-        }
+        "performer": [
+          { "@type": "MusicGroup", "name": "Alos" },
+          { "@type": "MusicGroup", "name": "Namarian" },
+          { "@type": "MusicGroup", "name": "Lorenzo Bibbiani" },
+          { "@type": "MusicGroup", "name": "Camilla Vu" },
+          { "@type": "MusicGroup", "name": "Rocco Prudente" },
+          { "@type": "MusicGroup", "name": "Gisy" },
+          { "@type": "MusicGroup", "name": "SG Crew" },
+          { "@type": "MusicGroup", "name": "Davide Di Cicco" },
+          { "@type": "MusicGroup", "name": "Coppola" },
+          { "@type": "MusicGroup", "name": "Alessandro Iris" },
+          { "@type": "MusicGroup", "name": "Blitz 75" },
+          { "@type": "MusicGroup", "name": "Eibi" }
+        ]
       }
     </script>
     <script>
@@ -358,7 +363,7 @@
       class="fixed inset-x-0 top-0 z-50 transition-colors duration-300"
     >
       <div
-        class="mx-auto flex max-w-shell items-center justify-between px-gutter py-[clamp(0.4rem,1vw,1rem)]"
+        class="mx-auto flex max-w-shell items-center justify-between px-gutter py-[clamp(0.4rem,1vw,1rem)] lg:justify-end"
       >
         <a
           href="#main"
@@ -381,6 +386,11 @@
             href="#main"
             class="sr-only focus:not-sr-only focus:rounded-full focus:bg-yellow focus:px-3 focus:py-2 focus:text-ink"
             >Home</a
+          >
+          <a
+            href="#finalisti"
+            class="hidden text-fine font-bold uppercase tracking-[0.18em] text-gray transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow md:inline"
+            >Finalisti</a
           >
           <a
             href="#contest"
@@ -408,11 +418,6 @@
             >Iscrizioni</a
           >
         </nav>
-        <a
-          href="#form"
-          class="inline-flex min-h-[44px] items-center rounded-full bg-yellow px-[clamp(1.1rem,1.6vw,1.9rem)] py-[clamp(0.55rem,0.7vw,0.85rem)] text-fine font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-white"
-          >Iscriviti</a
-        >
       </div>
     </header>
 
@@ -479,10 +484,10 @@
               class="mt-[clamp(2rem,3.5vw,3rem)] flex flex-col flex-wrap items-start gap-[clamp(0.75rem,1.2vw,1.25rem)] sm:flex-row sm:items-center"
             >
               <a
-                href="#form"
+                href="#finalisti"
                 class="inline-flex min-h-[44px] items-center gap-3 rounded-full bg-orange px-[clamp(1.5rem,2.2vw,2.5rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-yellow hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-yellow"
               >
-                Iscriviti ora
+                Scopri i 12 finalisti
                 <span aria-hidden="true">→</span>
               </a>
               <a
@@ -523,7 +528,7 @@
                   Finalisti
                 </dt>
                 <dd class="mt-1 font-display text-head font-bold text-yellow">
-                  10 progetti dal vivo
+                  12 progetti dal vivo
                 </dd>
               </div>
             </dl>
@@ -599,6 +604,60 @@
       </div>
 
       <section
+        id="finalisti"
+        class="relative overflow-hidden bg-orange py-section text-ink scroll-mt-24"
+      >
+        <div class="absolute inset-0 -z-10">
+          <img
+            src="img/wave-orange.png"
+            alt=""
+            aria-hidden="true"
+            class="h-full w-full scale-110 object-cover opacity-50 mix-blend-multiply blur-edge motion-safe:animate-drift"
+            loading="lazy"
+          />
+        </div>
+        <div
+          aria-hidden="true"
+          class="op-art pointer-events-none absolute -left-[10%] top-[8%] aspect-square w-[clamp(11rem,24vw,28rem)] text-ink/20 motion-safe:animate-spin-slow"
+        ></div>
+        <div class="relative mx-auto max-w-shell px-gutter">
+          <div class="mx-auto max-w-prose text-center">
+            <p class="font-display text-eyebrow font-bold uppercase text-ink">
+              Finalisti 2026
+            </p>
+            <h2
+              class="mt-[clamp(1rem,1.5vw,1.5rem)] font-display text-jumbo font-black uppercase leading-[0.9]"
+            >
+              12 progetti dal vivo
+            </h2>
+            <p
+              class="mt-[clamp(1.25rem,2vw,2rem)] text-lead font-medium text-ink/90"
+            >
+              Questi sono gli artisti selezionati che saliranno sul palco del
+              Teatro dei Rinnovati il 28 dicembre 2026.
+            </p>
+          </div>
+
+          <ul
+            class="mt-[clamp(2.5rem,5vw,5rem)] text-center font-display text-[clamp(1.5rem,5.5vw,4.5rem)] font-black uppercase leading-[1.02] tracking-tight [overflow-wrap:anywhere]"
+          >
+            <li>Alos</li>
+            <li>Namarian</li>
+            <li>Lorenzo Bibbiani</li>
+            <li>Camilla Vu</li>
+            <li>Rocco Prudente</li>
+            <li>Gisy</li>
+            <li>SG Crew</li>
+            <li>Davide Di Cicco</li>
+            <li>Coppola</li>
+            <li>Alessandro Iris</li>
+            <li>Blitz 75</li>
+            <li>Eibi</li>
+          </ul>
+        </div>
+      </section>
+
+      <section
         id="contest"
         class="relative overflow-hidden bg-ink py-section scroll-mt-24"
       >
@@ -634,7 +693,7 @@
               Sul prestigioso palco del
               <span class="font-medium text-white"
                 >Teatro dei Rinnovati di Siena</span
-              >, dieci progetti selezionati si sfideranno dal vivo davanti a una
+              >, dodici progetti selezionati si sfideranno dal vivo davanti a una
               giuria composta da professionisti della musica e dello spettacolo.
             </p>
           </div>
@@ -1516,530 +1575,20 @@
             <div class="lg:col-span-5">
               <p class="text-body text-ink/80">
                 Le candidature sono aperte fino alle ore 23:59 del 15 novembre
-                2026. Consulta il regolamento ufficiale, verifica i requisiti di
-                partecipazione e completa il modulo di iscrizione.
+                2026. Consulta il regolamento ufficiale.
               </p>
-              <div
-                class="mt-[clamp(1.5rem,2vw,2rem)] flex flex-col gap-[clamp(0.75rem,1vw,1rem)] sm:flex-row"
-              >
-                <a
-                  href="#form"
-                  class="inline-flex min-h-[44px] flex-1 items-center justify-center gap-3 whitespace-nowrap rounded-full bg-ink px-[clamp(1.25rem,2vw,2rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-bold uppercase tracking-[0.2em] text-white transition hover:bg-orange focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink"
-                >
-                  Vai al modulo <span aria-hidden="true">↓</span>
-                </a>
+              <div class="mt-[clamp(1.5rem,2vw,2rem)]">
                 <a
                   href="docs/regolamento-etvac-2026.pdf"
                   target="_blank"
                   rel="noopener"
-                  class="inline-flex min-h-[44px] flex-1 items-center justify-center rounded-full border-2 border-ink px-[clamp(1.25rem,2vw,2rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-ink hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink"
+                  class="inline-flex min-h-[44px] items-center justify-center rounded-full border-2 border-ink px-[clamp(1.75rem,2.5vw,3rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-ink hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink"
                 >
                   Regolamento
                 </a>
               </div>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section
-        id="form"
-        class="relative overflow-hidden bg-ink py-section scroll-mt-24"
-      >
-        <div class="mx-auto max-w-shell px-gutter">
-          <div class="grid gap-[clamp(2rem,4vw,4rem)] lg:grid-cols-12">
-            <div class="lg:col-span-5">
-              <p
-                class="font-display text-eyebrow font-bold uppercase text-yellow"
-              >
-                Modulo di iscrizione
-              </p>
-              <h2
-                class="mt-[clamp(1rem,1.5vw,1.5rem)] font-display text-title font-black uppercase leading-[0.92]"
-              >
-                Candida il tuo brano
-              </h2>
-              <p class="mt-[clamp(1.25rem,2vw,2rem)] text-body text-gray">
-                Per risultare correttamente iscritti è necessario:
-              </p>
-              <ul
-                class="mt-[clamp(1rem,1.5vw,1.5rem)] space-y-3 text-body text-gray"
-              >
-                <li class="flex gap-3">
-                  <span aria-hidden="true" class="mt-1 text-yellow">→</span>
-                  compilare il modulo in ogni sua parte obbligatoria;
-                </li>
-                <li class="flex gap-3">
-                  <span aria-hidden="true" class="mt-1 text-yellow">→</span>
-                  allegare la demo del brano, il testo (con traduzione se in
-                  inglese), una sintesi del testo e una breve biografia;
-                </li>
-                <li class="flex gap-3">
-                  <span aria-hidden="true" class="mt-1 text-yellow">→</span>
-                  leggere e accettare regolamento e informativa privacy;
-                </li>
-                <li class="flex gap-3">
-                  <span aria-hidden="true" class="mt-1 text-yellow">→</span>
-                  effettuare il bonifico della quota di iscrizione di
-                  <span class="font-medium text-white">€&nbsp;20,00</span>
-                  con i dati indicati qui sotto.
-                </li>
-              </ul>
-              <div
-                class="mt-[clamp(1.5rem,2.5vw,2.5rem)] rounded-2xl border border-yellow/30 bg-yellow/[0.06] p-[clamp(1.1rem,1.6vw,1.75rem)]"
-              >
-                <p
-                  class="font-display text-eyebrow font-bold uppercase text-yellow"
-                >
-                  Dati per il bonifico
-                </p>
-                <dl
-                  class="mt-[clamp(1rem,1.5vw,1.5rem)] space-y-[clamp(0.75rem,1.2vw,1.1rem)]"
-                >
-                  <div>
-                    <dt
-                      class="text-fine font-medium uppercase tracking-wide text-gray"
-                    >
-                      IBAN
-                    </dt>
-                    <dd
-                      class="mt-1 select-all break-all text-lead font-semibold tracking-wide text-white"
-                    >
-                      IT52Q0707572051000000725297
-                    </dd>
-                  </div>
-                  <div>
-                    <dt
-                      class="text-fine font-medium uppercase tracking-wide text-gray"
-                    >
-                      Intestatario
-                    </dt>
-                    <dd class="mt-1 text-body font-medium text-white">
-                      Associazione Arturo Pratelli
-                    </dd>
-                  </div>
-                  <div>
-                    <dt
-                      class="text-fine font-medium uppercase tracking-wide text-gray"
-                    >
-                      Causale
-                    </dt>
-                    <dd class="mt-1 text-body font-medium text-white">
-                      Iscrizione E Ti Vengo A Cercare 2026 —
-                      <span class="text-yellow">NOME ARTISTA/BAND</span>
-                    </dd>
-                  </div>
-                </dl>
-              </div>
-              <div
-                class="mt-[clamp(1.5rem,2.5vw,2.5rem)] space-y-3 rounded-2xl border border-white/10 bg-white/[0.03] p-[clamp(1.1rem,1.6vw,1.75rem)] text-body text-gray"
-              >
-                <p>
-                  Non hai ancora una demo? Scrivici a
-                  <a
-                    href="mailto:info@etvac.it"
-                    class="font-medium text-yellow underline decoration-yellow/40 underline-offset-4 hover:decoration-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
-                    >info@etvac.it</a
-                  >.
-                </p>
-                <p>
-                  Per informazioni, richieste o dubbi:
-                  <a
-                    href="mailto:info@etvac.it"
-                    class="font-medium text-yellow underline decoration-yellow/40 underline-offset-4 hover:decoration-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
-                    >info@etvac.it</a
-                  >.
-                </p>
-              </div>
-            </div>
-
-            <div class="lg:col-span-7">
-              <form
-                id="iscrizione-form"
-                action="https://formspree.io/f/mojzzgrw"
-                method="post"
-                class="grid gap-[clamp(0.85rem,2vw,1.75rem)] sm:grid-cols-2"
-              >
-                <input
-                  type="hidden"
-                  name="_subject"
-                  value="Nuova candidatura ETVAC 2026"
-                />
-                <input
-                  type="text"
-                  name="_gotcha"
-                  tabindex="-1"
-                  autocomplete="off"
-                  aria-hidden="true"
-                  class="hidden"
-                />
-                <p class="text-fine text-gray sm:col-span-2">
-                  I campi contrassegnati con
-                  <span class="text-yellow">*</span> sono obbligatori.
-                </p>
-
-                <div class="sm:col-span-2">
-                  <label
-                    for="band-name"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >Nome artista / band
-                    <span class="text-yellow" aria-hidden="true">*</span></label
-                  >
-                  <input
-                    id="band-name"
-                    name="band-name"
-                    type="text"
-                    required
-                    autocomplete="organization"
-                    class="min-h-[44px] w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  />
-                </div>
-
-                <div class="sm:col-span-2">
-                  <label
-                    for="referente"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >Nome e cognome dell'artista / referente della band
-                    <span class="text-yellow" aria-hidden="true">*</span></label
-                  >
-                  <input
-                    id="referente"
-                    name="referente"
-                    type="text"
-                    required
-                    autocomplete="name"
-                    class="min-h-[44px] w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  />
-                </div>
-
-                <div class="sm:col-span-2">
-                  <label
-                    for="componenti"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >Altri componenti della band e relativi strumenti</label
-                  >
-                  <textarea
-                    id="componenti"
-                    name="componenti"
-                    rows="3"
-                    aria-describedby="componenti-help"
-                    class="w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  ></textarea>
-                  <p id="componenti-help" class="mt-1.5 text-fine text-gray/70">
-                    Solo per le band: nome, cognome e strumento di ciascun
-                    componente.
-                  </p>
-                </div>
-
-                <div class="sm:col-span-2">
-                  <label
-                    for="nascita"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >Luogo e data di nascita dell'artista / referente
-                    <span class="text-yellow" aria-hidden="true">*</span></label
-                  >
-                  <input
-                    id="nascita"
-                    name="nascita"
-                    type="text"
-                    required
-                    placeholder="Es. Siena, 12/05/1998"
-                    class="min-h-[44px] w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  />
-                </div>
-
-                <div>
-                  <label
-                    for="email"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >E-mail di riferimento
-                    <span class="text-yellow" aria-hidden="true">*</span></label
-                  >
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    required
-                    autocomplete="email"
-                    class="min-h-[44px] w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  />
-                </div>
-
-                <div>
-                  <label
-                    for="telefono"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >Numero di telefono
-                    <span class="text-yellow" aria-hidden="true">*</span></label
-                  >
-                  <input
-                    id="telefono"
-                    name="telefono"
-                    type="tel"
-                    required
-                    autocomplete="tel"
-                    class="min-h-[44px] w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  />
-                </div>
-
-                <div class="sm:col-span-2">
-                  <label
-                    for="social"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >Link ai profili social</label
-                  >
-                  <input
-                    id="social"
-                    name="social"
-                    type="url"
-                    inputmode="url"
-                    placeholder="Instagram, Spotify, YouTube, SoundCloud, Bandcamp…"
-                    aria-describedby="social-help"
-                    class="min-h-[44px] w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  />
-                  <p id="social-help" class="mt-1.5 text-fine text-gray/70">
-                    Campo non obbligatorio.
-                  </p>
-                </div>
-
-                <div>
-                  <label
-                    for="demo"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >Link alla demo del brano
-                    <span class="text-yellow" aria-hidden="true">*</span></label
-                  >
-                  <input
-                    id="demo"
-                    name="demo"
-                    type="url"
-                    required
-                    inputmode="url"
-                    placeholder="https://… (Drive, WeTransfer, SoundCloud, YouTube)"
-                    aria-describedby="demo-help"
-                    class="min-h-[44px] w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  />
-                  <p id="demo-help" class="mt-1.5 text-fine text-gray/70">
-                    Il brano deve essere inedito. Carica l'audio su Drive /
-                    WeTransfer / SoundCloud e incolla qui il link condivisibile.
-                  </p>
-                </div>
-
-                <div>
-                  <label
-                    for="testo-file"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >Link al testo del brano
-                    <span class="text-yellow" aria-hidden="true">*</span></label
-                  >
-                  <input
-                    id="testo-file"
-                    name="testo"
-                    type="url"
-                    required
-                    inputmode="url"
-                    placeholder="https://… (link al file Word o PDF)"
-                    aria-describedby="testo-help"
-                    class="min-h-[44px] w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  />
-                  <p id="testo-help" class="mt-1.5 text-fine text-gray/70">
-                    Link a un file Word o PDF (es. Google Drive). Se il testo è
-                    in inglese, includi anche la traduzione.
-                  </p>
-                </div>
-
-                <div class="sm:col-span-2">
-                  <label
-                    for="sintesi"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >Sintesi del testo
-                    <span class="text-yellow" aria-hidden="true">*</span></label
-                  >
-                  <textarea
-                    id="sintesi"
-                    name="sintesi"
-                    rows="3"
-                    required
-                    data-wordcount="40-60"
-                    aria-describedby="sintesi-help"
-                    class="w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  ></textarea>
-                  <p id="sintesi-help" class="mt-1.5 text-fine text-gray/70">
-                    Una sintesi del significato del brano.
-                    <span data-wordcount-label>40–60 parole.</span>
-                  </p>
-                </div>
-
-                <div class="sm:col-span-2">
-                  <label
-                    for="bio"
-                    class="mb-2 block text-fine font-medium text-white"
-                    >Breve biografia dell'artista / band
-                    <span class="text-yellow" aria-hidden="true">*</span></label
-                  >
-                  <textarea
-                    id="bio"
-                    name="bio"
-                    rows="4"
-                    required
-                    data-wordcount="80-120"
-                    aria-describedby="bio-help"
-                    class="w-full rounded-xl border border-white/15 bg-white/[0.04] px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body text-white transition placeholder:text-gray/40 focus:border-yellow focus:bg-white/[0.07] focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow"
-                  ></textarea>
-                  <p id="bio-help" class="mt-1.5 text-fine text-gray/70">
-                    <span data-wordcount-label>80–120 parole.</span>
-                  </p>
-                </div>
-
-                <fieldset
-                  class="sm:col-span-2 space-y-[clamp(0.75rem,1.2vw,1.25rem)] rounded-2xl border border-white/10 bg-white/[0.03] p-[clamp(1.1rem,1.6vw,1.75rem)]"
-                >
-                  <legend
-                    class="px-2 text-fine font-medium uppercase tracking-wide text-yellow"
-                  >
-                    Consensi obbligatori
-                  </legend>
-
-                  <label
-                    for="privacy"
-                    class="flex cursor-pointer items-start gap-3 text-body text-gray"
-                  >
-                    <input
-                      id="privacy"
-                      name="privacy"
-                      type="checkbox"
-                      required
-                      class="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-orange focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
-                    />
-                    <span>
-                      Confermo di aver letto l'informativa sulla privacy e di
-                      accettarla.
-                      <a
-                        href="docs/privacy.pdf"
-                        target="_blank"
-                        rel="noopener"
-                        class="font-medium text-yellow underline decoration-yellow/40 underline-offset-4 hover:decoration-yellow"
-                        >Informativa privacy</a
-                      >
-                      <span class="text-yellow" aria-hidden="true">*</span>
-                    </span>
-                  </label>
-
-                  <label
-                    for="regolamento-ck"
-                    class="flex cursor-pointer items-start gap-3 text-body text-gray"
-                  >
-                    <input
-                      id="regolamento-ck"
-                      name="regolamento"
-                      type="checkbox"
-                      required
-                      class="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-orange focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
-                    />
-                    <span>
-                      Confermo di aver letto il regolamento e di accettarlo in
-                      ogni suo articolo.
-                      <a
-                        href="docs/regolamento-etvac-2026.pdf"
-                        target="_blank"
-                        rel="noopener"
-                        class="font-medium text-yellow underline decoration-yellow/40 underline-offset-4 hover:decoration-yellow"
-                        >Regolamento ETVAC 2026</a
-                      >
-                      <span class="text-yellow" aria-hidden="true">*</span>
-                    </span>
-                  </label>
-
-                  <label
-                    for="diritti"
-                    class="flex cursor-pointer items-start gap-3 text-body text-gray"
-                  >
-                    <input
-                      id="diritti"
-                      name="diritti"
-                      type="checkbox"
-                      required
-                      class="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-orange focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
-                    />
-                    <span>
-                      Confermo di concedere i diritti audio e video del mio
-                      brano a E Ti Vengo a Cercare 2026 – Siena Music Contest a
-                      fini promozionali e per la riproduzione presso le radio
-                      instore dei punti vendita di Etruria Retail dal 1° gennaio
-                      2027 al 30 giugno 2027.
-                      <span class="text-yellow" aria-hidden="true">*</span>
-                    </span>
-                  </label>
-                </fieldset>
-
-                <div class="sm:col-span-2">
-                  <button
-                    type="submit"
-                    class="inline-flex min-h-[44px] w-full items-center justify-center gap-3 rounded-full bg-orange px-[clamp(1.75rem,2.5vw,3rem)] py-[clamp(0.95rem,1.2vw,1.35rem)] text-lead font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-yellow hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-yellow sm:w-auto"
-                  >
-                    Invia la candidatura <span aria-hidden="true">→</span>
-                  </button>
-                  <p class="mt-4 text-fine text-gray/70">
-                    Dopo l'invio del modulo ricordati di effettuare il bonifico
-                    della quota di € 20,00 utilizzando i dati per il bonifico
-                    (IBAN e causale) riportati nella pagina.
-                  </p>
-                  <p
-                    id="form-status"
-                    role="status"
-                    aria-live="polite"
-                    class="mt-4 hidden rounded-xl px-[clamp(0.9rem,1.2vw,1.25rem)] py-[clamp(0.75rem,1vw,1rem)] text-body font-medium"
-                  ></p>
-                </div>
-              </form>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="finalcta"
-        class="relative flex min-h-[80svh] items-center overflow-hidden bg-orange py-section text-ink"
-      >
-        <div class="absolute inset-0 -z-10">
-          <img
-            src="img/wave-orange.png"
-            alt=""
-            aria-hidden="true"
-            class="h-full w-full scale-110 object-cover opacity-60 mix-blend-multiply blur-edge motion-safe:animate-drift"
-            loading="lazy"
-          />
-          <div
-            class="absolute inset-0 bg-gradient-to-tr from-orange/60 via-transparent to-yellow/30"
-          ></div>
-        </div>
-        <div
-          aria-hidden="true"
-          class="op-art pointer-events-none absolute -bottom-[12%] -right-[6%] aspect-square w-[clamp(15rem,32vw,38rem)] text-ink/20 motion-safe:animate-spin-slow"
-        ></div>
-        <div class="relative mx-auto max-w-shell px-gutter">
-          <p class="font-display text-eyebrow font-bold uppercase text-ink">
-            Porta la tua musica sul palco
-          </p>
-          <h2
-            class="mt-[clamp(1rem,2vw,2rem)] max-w-[15ch] font-display text-jumbo font-black uppercase leading-[0.88] [overflow-wrap:anywhere]"
-          >
-            Falla ascoltare a chi può fare la
-            <span class="text-stroke text-ink">differenza</span>
-          </h2>
-          <p
-            class="mt-[clamp(1.5rem,2.5vw,2.5rem)] max-w-prose text-lead font-medium text-ink/80"
-          >
-            Se sei un artista, un cantautore o una band under 30 con brani
-            originali, questa è l'occasione per incontrare i professionisti del
-            settore e dare visibilità alla tua musica.
-          </p>
-          <a
-            href="#form"
-            class="mt-[clamp(2rem,3vw,3rem)] inline-flex min-h-[44px] items-center gap-3 rounded-full bg-ink px-[clamp(1.75rem,2.5vw,3rem)] py-[clamp(0.95rem,1.2vw,1.35rem)] text-lead font-bold uppercase tracking-[0.2em] text-white transition hover:bg-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink"
-          >
-            Iscriviti a ETVAC 2026 <span aria-hidden="true">→</span>
-          </a>
         </div>
       </section>
 
@@ -2245,29 +1794,6 @@
       onScroll();
       window.addEventListener("scroll", onScroll, { passive: true });
 
-      document.querySelectorAll("textarea[data-wordcount]").forEach((field) => {
-        const [min, max] = field.dataset.wordcount.split("-").map(Number);
-        const label = document.querySelector(
-          "#" +
-            field.getAttribute("aria-describedby") +
-            " [data-wordcount-label]",
-        );
-        const base = label ? label.textContent : "";
-        const update = () => {
-          const words = field.value.trim().split(/\s+/).filter(Boolean).length;
-          if (!label) return;
-          const ok = words >= min && words <= max;
-          label.textContent = base + " — " + words + " parole";
-          label.classList.toggle("text-yellow", !ok && words > 0);
-          field.setCustomValidity(
-            words === 0 || ok
-              ? ""
-              : "Inserisci tra " + min + " e " + max + " parole.",
-          );
-        };
-        field.addEventListener("input", update);
-      });
-
       const reduceMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)",
       ).matches;
@@ -2290,14 +1816,13 @@
 
       const boundaries = [
         { before: "marquee", prev: "#0a0a0a", next: "#eae33a" },
-        { before: "contest", prev: "#eae33a", next: "#0a0a0a" },
+        { before: "finalisti", prev: "#eae33a", next: "#e85321" },
+        { before: "contest", prev: "#e85321", next: "#0a0a0a" },
         { before: "premi", prev: "#0a0a0a", next: "#e85321" },
         { before: "gallery", prev: "#e85321", next: "#0a0a0a" },
         { before: "visibilita", prev: "#0a0a0a", next: "#155da2" },
         { before: "iscrizioni", prev: "#155da2", next: "#eae33a" },
-        { before: "form", prev: "#eae33a", next: "#0a0a0a" },
-        { before: "finalcta", prev: "#0a0a0a", next: "#e85321" },
-        { before: "partner", prev: "#e85321", next: "#0a0a0a" },
+        { before: "partner", prev: "#eae33a", next: "#0a0a0a" },
       ];
 
       boundaries.forEach(({ before, prev, next }, i) => {
@@ -2434,70 +1959,6 @@
           card.addEventListener("pointerleave", () => {
             card.style.transform = "";
           });
-        });
-      }
-
-      const iscrizioneForm = document.getElementById("iscrizione-form");
-      if (iscrizioneForm) {
-        const status = document.getElementById("form-status");
-        const submitBtn = iscrizioneForm.querySelector('button[type="submit"]');
-        const showStatus = (msg, ok) => {
-          status.textContent = msg;
-          status.classList.remove(
-            "hidden",
-            "bg-yellow",
-            "text-ink",
-            "bg-white/10",
-            "text-white",
-          );
-          status.classList.add(
-            ...(ok ? ["bg-yellow", "text-ink"] : ["bg-white/10", "text-white"]),
-          );
-        };
-        iscrizioneForm.addEventListener("submit", async (e) => {
-          e.preventDefault();
-          if (!iscrizioneForm.reportValidity()) return;
-          submitBtn.disabled = true;
-          const original = submitBtn.innerHTML;
-          submitBtn.innerHTML = "Invio in corso…";
-          try {
-            const res = await fetch(iscrizioneForm.action, {
-              method: "POST",
-              body: new FormData(iscrizioneForm),
-              headers: { Accept: "application/json" },
-            });
-            if (res.ok) {
-              const email =
-                iscrizioneForm.querySelector('[name="email"]')?.value || "";
-              const gotcha =
-                iscrizioneForm.querySelector('[name="_gotcha"]')?.value || "";
-              fetch("/api/autoresponse", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ email, _gotcha: gotcha }),
-              }).catch(() => {});
-              iscrizioneForm.reset();
-              showStatus(
-                "Candidatura inviata! Ti risponderemo via email. Ricordati del bonifico di € 20,00.",
-                true,
-              );
-            } else {
-              const data = await res.json().catch(() => ({}));
-              showStatus(
-                data?.errors?.[0]?.message ||
-                  "Invio non riuscito. Riprova o scrivici a info@etvac.it.",
-                false,
-              );
-            }
-          } catch (err) {
-            showStatus(
-              "Errore di rete. Controlla la connessione e riprova.",
-              false,
-            );
-          } finally {
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = original;
-          }
         });
       }
     </script>
