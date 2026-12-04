@@ -10,3 +10,6 @@ Font esportati.zip
 .netlify
 
 .history/
+
+.impeccable/hook.cache.json
+.impeccable/config.local.json
