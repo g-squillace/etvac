@@ -398,7 +398,7 @@
           >
           <a
             href="#biglietti"
-            class="inline-flex min-h-[44px] items-center rounded-full bg-yellow px-[clamp(1.1rem,1.6vw,1.9rem)] py-[clamp(0.55rem,0.7vw,0.85rem)] text-fine font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-white"
+            class="hidden text-fine font-bold uppercase tracking-[0.18em] text-gray transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow md:inline"
             >Biglietti</a
           >
           <a
@@ -1841,7 +1841,7 @@
 
     <footer
       id="site-footer"
-      class="bg-ink py-[clamp(2.5rem,5vw,5rem)] text-gray"
+      class="bg-ink py-[clamp(2.5rem,5vw,5rem)] pb-[clamp(9rem,14vw,12rem)] text-gray"
     >
       <div
         class="mx-auto flex max-w-shell flex-col gap-[clamp(1.5rem,2.5vw,2.5rem)] px-gutter md:flex-row md:items-end md:justify-between"
@@ -1896,6 +1896,46 @@
     </footer>
 
     <div
+      id="ticket-bar"
+      class="invisible fixed inset-x-0 bottom-0 z-50 translate-y-full border-t-2 border-ink/20 bg-yellow transition-transform duration-300 motion-reduce:transition-none"
+    >
+      <div
+        class="mx-auto flex max-w-shell flex-col items-center justify-between gap-[clamp(0.6rem,1vw,1.25rem)] px-gutter py-[clamp(0.6rem,1vw,1rem)] sm:flex-row"
+      >
+        <p
+          class="text-center font-display text-fine font-black uppercase leading-tight tracking-tight text-ink sm:text-left sm:text-head"
+        >
+          Prenota ora il tuo biglietto
+        </p>
+        <div
+          class="flex w-full items-center justify-center gap-[clamp(0.5rem,0.9vw,0.85rem)] sm:w-auto"
+        >
+          <a
+            href="#biglietti"
+            class="inline-flex min-h-[44px] flex-1 items-center justify-center whitespace-nowrap rounded-full border-2 border-ink px-[clamp(0.9rem,1.6vw,1.75rem)] py-[clamp(0.5rem,0.7vw,0.8rem)] text-fine font-bold uppercase tracking-[0.15em] text-ink transition hover:bg-ink hover:text-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink sm:flex-none"
+            >Come fare</a
+          >
+          <a
+            href="https://wa.me/39335459547?text=Salve%2C%20vorrei%20prenotare%20i%20biglietti%20per%20E%20Ti%20Vengo%20a%20Cercare%202026.%20Nominativi%3A%20"
+            target="_blank"
+            rel="noopener"
+            class="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-ink px-[clamp(0.9rem,1.6vw,1.75rem)] py-[clamp(0.5rem,0.7vw,0.8rem)] text-fine font-bold uppercase tracking-[0.15em] text-white transition hover:bg-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink sm:flex-none"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              class="h-[1.5em] w-[1.5em] shrink-0"
+            >
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            Scrivi su WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div
       id="lightbox"
       class="fixed inset-0 z-[100] hidden items-center justify-center bg-ink/95 p-[clamp(1rem,4vw,4rem)] backdrop-blur-md"
       role="dialog"
@@ -1943,6 +1983,33 @@
     </div>
 
     <script>
+      const ticketBar = document.getElementById("ticket-bar");
+      if (ticketBar) {
+        const ticketSection = document.getElementById("biglietti");
+        const hiddenBar = ["invisible", "translate-y-full"];
+        let pastHero = false;
+        let readingTickets = false;
+        const syncTicketBar = () => {
+          const hide = !pastHero || readingTickets;
+          hiddenBar.forEach((c) => ticketBar.classList.toggle(c, hide));
+        };
+        const onTicketScroll = () => {
+          pastHero = window.scrollY > window.innerHeight * 0.6;
+          syncTicketBar();
+        };
+        onTicketScroll();
+        window.addEventListener("scroll", onTicketScroll, { passive: true });
+        if (ticketSection && "IntersectionObserver" in window) {
+          new IntersectionObserver(
+            (entries) => {
+              readingTickets = entries[0].isIntersecting;
+              syncTicketBar();
+            },
+            { threshold: 0.15 },
+          ).observe(ticketSection);
+        }
+      }
+
       const siteHeader = document.getElementById("site-header");
       const headerScrolled = [
         "bg-ink/80",
