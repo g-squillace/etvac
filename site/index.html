@@ -6,7 +6,7 @@
     <title>E Ti Vengo a Cercare 2026 – Siena Music Contest</title>
     <meta
       name="description"
-      content="Contest musicale per artisti e band emergenti under 30 a Siena. Premi discografici, registrazione in studio professionale e opportunità di promozione per la musica originale. 28 dicembre 2026, Teatro dei Rinnovati."
+      content="Contest musicale per artisti e band emergenti under 30 a Siena. 12 progetti dal vivo il 28 dicembre 2026 al Teatro dei Rinnovati. Biglietti su prenotazione WhatsApp con donazione minima di 15 euro."
     />
     <meta name="theme-color" content="#0a0a0a" />
     <meta name="robots" content="index, follow" />
@@ -51,7 +51,7 @@
     />
     <meta
       property="og:description"
-      content="Il contest di musica originale dedicato ad artisti, cantautori e band under 30. 28 dicembre 2026, Teatro dei Rinnovati, Siena."
+      content="12 progetti dal vivo il 28 dicembre 2026 al Teatro dei Rinnovati, Siena. Biglietti su prenotazione, donazione minima 15 euro."
     />
     <meta property="og:image" content="https://etvac.it/img/wave-orange.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -61,7 +61,7 @@
     />
     <meta
       name="twitter:description"
-      content="Il contest di musica originale dedicato ad artisti, cantautori e band under 30. 28 dicembre 2026, Teatro dei Rinnovati, Siena."
+      content="12 progetti dal vivo il 28 dicembre 2026 al Teatro dei Rinnovati, Siena. Biglietti su prenotazione, donazione minima 15 euro."
     />
     <meta name="twitter:image" content="https://etvac.it/img/wave-orange.png" />
 
@@ -296,6 +296,15 @@
           "url": "https://etvac.it/",
           "email": "info@etvac.it"
         },
+        "offers": {
+          "@type": "Offer",
+          "name": "Ingresso con donazione minima",
+          "price": "15.00",
+          "priceCurrency": "EUR",
+          "url": "https://etvac.it/#biglietti",
+          "availability": "https://schema.org/InStock",
+          "validThrough": "2026-12-28T19:30:00+01:00"
+        },
         "performer": [
           { "@type": "MusicGroup", "name": "Alos" },
           { "@type": "MusicGroup", "name": "Namarian" },
@@ -386,6 +395,11 @@
             href="#main"
             class="sr-only focus:not-sr-only focus:rounded-full focus:bg-yellow focus:px-3 focus:py-2 focus:text-ink"
             >Home</a
+          >
+          <a
+            href="#biglietti"
+            class="inline-flex min-h-[44px] items-center rounded-full bg-yellow px-[clamp(1.1rem,1.6vw,1.9rem)] py-[clamp(0.55rem,0.7vw,0.85rem)] text-fine font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-white"
+            >Biglietti</a
           >
           <a
             href="#finalisti"
@@ -484,22 +498,22 @@
               class="mt-[clamp(2rem,3.5vw,3rem)] flex flex-col flex-wrap items-start gap-[clamp(0.75rem,1.2vw,1.25rem)] sm:flex-row sm:items-center"
             >
               <a
-                href="#finalisti"
+                href="#biglietti"
                 class="inline-flex min-h-[44px] items-center gap-3 rounded-full bg-orange px-[clamp(1.5rem,2.2vw,2.5rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-yellow hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-yellow"
               >
-                Scopri i 12 finalisti
+                Prenota il biglietto
                 <span aria-hidden="true">→</span>
               </a>
               <a
-                href="#premi"
+                href="#finalisti"
                 class="inline-flex min-h-[44px] items-center rounded-full border border-white/30 px-[clamp(1.5rem,2.2vw,2.5rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-medium uppercase tracking-[0.2em] text-white transition hover:border-white hover:bg-white hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-white"
               >
-                Scopri i premi
+                I 12 finalisti
               </a>
             </div>
 
             <dl
-              class="mt-[clamp(2.5rem,4vw,4rem)] grid max-w-3xl grid-cols-2 gap-[clamp(1rem,2vw,2rem)] border-t border-white/15 pt-[clamp(1.5rem,2.5vw,2.5rem)] sm:grid-cols-3"
+              class="mt-[clamp(2.5rem,4vw,4rem)] grid max-w-3xl grid-cols-2 gap-[clamp(1rem,2vw,2rem)] border-t border-white/15 pt-[clamp(1.5rem,2.5vw,2.5rem)] lg:grid-cols-4"
             >
               <div>
                 <dt
@@ -521,7 +535,7 @@
                   Teatro dei Rinnovati
                 </dd>
               </div>
-              <div class="col-span-2 sm:col-span-1">
+              <div>
                 <dt
                   class="font-display text-eyebrow font-bold uppercase text-gray"
                 >
@@ -529,6 +543,16 @@
                 </dt>
                 <dd class="mt-1 font-display text-head font-bold text-yellow">
                   12 progetti dal vivo
+                </dd>
+              </div>
+              <div>
+                <dt
+                  class="font-display text-eyebrow font-bold uppercase text-gray"
+                >
+                  Ingresso
+                </dt>
+                <dd class="mt-1 font-display text-head font-bold text-white">
+                  Donazione da 15 €
                 </dd>
               </div>
             </dl>
@@ -654,6 +678,143 @@
             <li>Blitz 75</li>
             <li>Eibi</li>
           </ul>
+        </div>
+      </section>
+
+      <section
+        id="biglietti"
+        class="relative overflow-hidden bg-blue py-section text-white scroll-mt-24"
+      >
+        <div class="absolute inset-0 -z-10 opacity-25">
+          <img
+            src="img/wave-amber.png"
+            alt=""
+            aria-hidden="true"
+            class="h-full w-full scale-110 object-cover mix-blend-soft-light blur-edge motion-safe:animate-drift"
+            loading="lazy"
+          />
+        </div>
+        <div
+          class="relative mx-auto grid max-w-shell gap-[clamp(2rem,4vw,4rem)] px-gutter lg:grid-cols-12"
+        >
+          <div class="lg:col-span-5">
+            <p
+              class="font-display text-eyebrow font-bold uppercase text-yellow"
+            >
+              Biglietti
+            </p>
+            <h2
+              class="mt-[clamp(1rem,1.5vw,1.5rem)] font-display text-jumbo font-black uppercase leading-[0.9]"
+            >
+              Prenota il tuo posto
+            </h2>
+            <p class="mt-[clamp(1.25rem,2vw,2rem)] text-lead text-white/90">
+              Si entra con una
+              <span class="font-bold text-yellow"
+                >donazione minima di 15 euro</span
+              >. Le prenotazioni restano aperte fino a esaurimento posti.
+            </p>
+
+            <a
+              href="https://wa.me/39335459547?text=Salve%2C%20vorrei%20prenotare%20i%20biglietti%20per%20E%20Ti%20Vengo%20a%20Cercare%202026.%20Nominativi%3A%20"
+              target="_blank"
+              rel="noopener"
+              class="mt-[clamp(1.75rem,2.5vw,2.5rem)] inline-flex min-h-[44px] items-center gap-3 rounded-full bg-yellow px-[clamp(1.5rem,2.2vw,2.5rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-yellow"
+            >
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                class="h-[1.5em] w-[1.5em] shrink-0"
+              >
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Prenota su WhatsApp
+            </a>
+
+            <p class="mt-[clamp(1.25rem,2vw,1.75rem)] text-body text-white/85">
+              Oppure scrivi tu al
+              <a
+                href="https://wa.me/39335459547"
+                target="_blank"
+                rel="noopener"
+                class="font-bold text-white underline decoration-white/40 underline-offset-4 transition hover:text-yellow hover:decoration-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >+39 335 459 547</a
+              >
+              indicando i nominativi degli acquirenti: a ogni prenotato viene
+              assegnato un posto in teatro al momento della prenotazione.
+            </p>
+            <p class="mt-[clamp(0.75rem,1.2vw,1.25rem)] text-body text-white/85">
+              Per qualsiasi informazione:
+              <a
+                href="mailto:assarturopratelli.eventi@gmail.com"
+                class="font-bold text-white underline decoration-white/40 underline-offset-4 transition hover:text-yellow hover:decoration-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow [overflow-wrap:anywhere]"
+                >assarturopratelli.eventi@gmail.com</a
+              >
+            </p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <ol class="space-y-[clamp(0.85rem,1.4vw,1.35rem)]">
+              <li class="rounded-[clamp(1rem,1.6vw,1.75rem)] bg-ink/30 p-[clamp(1.25rem,2.2vw,2.25rem)] ring-1 ring-white/15">
+                <p class="font-display text-eyebrow font-bold uppercase text-white">Passo 1 — Prenota</p>
+                <p class="mt-[clamp(0.5rem,0.9vw,0.9rem)] text-body text-white/90">
+                  Manda un messaggio WhatsApp al +39 335 459 547 con i nominativi
+                  degli acquirenti. Il posto in teatro viene assegnato al momento
+                  della prenotazione.
+                </p>
+              </li>
+              <li class="rounded-[clamp(1rem,1.6vw,1.75rem)] bg-ink/30 p-[clamp(1.25rem,2.2vw,2.25rem)] ring-1 ring-white/15">
+                <p class="font-display text-eyebrow font-bold uppercase text-white">Passo 2 — Fai la donazione</p>
+                <p class="mt-[clamp(0.5rem,0.9vw,0.9rem)] text-body text-white/90">
+                  In contanti al momento del ritiro, oppure con bonifico
+                  istantaneo all’IBAN dell’Associazione Arturo Pratelli
+                  <span
+                    class="font-bold tracking-wide text-white [overflow-wrap:anywhere]"
+                    >IT52Q0707572051000000725297</span
+                  >, con causale “NOME COGNOME — numero X biglietti ETVAC26”.
+                </p>
+              </li>
+              <li class="rounded-[clamp(1rem,1.6vw,1.75rem)] bg-ink/30 p-[clamp(1.25rem,2.2vw,2.25rem)] ring-1 ring-white/15">
+                <p class="font-display text-eyebrow font-bold uppercase text-white">Passo 3 — Ritira i biglietti</p>
+                <p class="mt-[clamp(0.5rem,0.9vw,0.9rem)] text-body text-white/90">
+                  Il ritiro di persona serve anche a chi ha già fatto il
+                  bonifico: senza biglietto in mano non si entra.
+                </p>
+                <ul
+                  class="mt-[clamp(0.85rem,1.4vw,1.35rem)] space-y-[clamp(0.6rem,1vw,1rem)] text-body text-white/90"
+                >
+                  <li>
+                    <span class="font-bold text-yellow"
+                      >22 dicembre, 18:00 – 21:00</span
+                    ><br />
+                    Associazione Arturo Pratelli, via Tommaso Pendola 60, Siena
+                  </li>
+                  <li>
+                    <span class="font-bold text-yellow"
+                      >27 dicembre, 16:30 – 19:00</span
+                    ><br />
+                    Biglietteria del Teatro dei Rinnovati
+                  </li>
+                  <li>
+                    <span class="font-bold text-yellow"
+                      >28 dicembre, 10:00 – 13:00 e 17:00 – 20:30</span
+                    ><br />
+                    Biglietteria del Teatro dei Rinnovati
+                  </li>
+                </ul>
+              </li>
+            </ol>
+
+            <p
+              class="mt-[clamp(1.25rem,2vw,1.75rem)] rounded-[clamp(1rem,1.6vw,1.75rem)] border-2 border-yellow/70 bg-ink/40 p-[clamp(1.25rem,2.2vw,2.25rem)] text-body text-white"
+            >
+              <span class="font-bold uppercase text-yellow">Attenzione:</span>
+              chi ha prenotato ma non ha completato l’acquisto entro le ore 19:30
+              del 28 dicembre 2026 perde la priorità sul posto assegnato, e potrà
+              entrare solo se restano posti liberi.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -1704,7 +1865,9 @@
           <p class="font-medium text-white">
             28 dicembre 2026 — Teatro dei Rinnovati, Siena
           </p>
-          <p class="mt-1">Iscrizioni fino al 15 novembre 2026, ore 23:59</p>
+          <p class="mt-1">
+            Biglietti su prenotazione — donazione minima 15 €
+          </p>
         </div>
       </div>
       <div
@@ -1817,7 +1980,8 @@
       const boundaries = [
         { before: "marquee", prev: "#0a0a0a", next: "#eae33a" },
         { before: "finalisti", prev: "#eae33a", next: "#e85321" },
-        { before: "contest", prev: "#e85321", next: "#0a0a0a" },
+        { before: "biglietti", prev: "#e85321", next: "#155da2" },
+        { before: "contest", prev: "#155da2", next: "#0a0a0a" },
         { before: "premi", prev: "#0a0a0a", next: "#e85321" },
         { before: "gallery", prev: "#e85321", next: "#0a0a0a" },
         { before: "visibilita", prev: "#0a0a0a", next: "#155da2" },
