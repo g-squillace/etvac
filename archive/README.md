@@ -22,3 +22,23 @@ che disegna le onde di separazione fra una sezione e l'altra.
 Il backend resta in piedi: la function `netlify/functions/send-autoresponse.js`
 e la redirect `/api/autoresponse` non sono state toccate, e l'endpoint Formspree
 `https://formspree.io/f/mojzzgrw` è ancora attivo.
+
+---
+
+# Archivio biglietti 2026
+
+`index-2026-biglietti.html` è la pagina completa com'era mentre si vendevano i
+biglietti, salvata il 30 dicembre 2026 subito dopo la serata finale.
+
+Contiene, pronti da riusare:
+
+- la sezione blu `#biglietti`: donazione minima, link WhatsApp con messaggio
+  precompilato, i tre passi, IBAN e causale, le finestre di ritiro e il limite
+  delle 19:30
+- il banner giallo fisso `#ticket-bar` con il suo JavaScript, che compariva
+  dopo la prima schermata e si ritirava dentro la sezione biglietti
+- la lista dei dodici finalisti selezionati, prima che Gisy ed Eibi dessero
+  forfait
+
+Rimettendoli in pagina vanno aggiornati numero WhatsApp, IBAN, importo, date di
+ritiro e, nel JavaScript, l'array `boundaries` delle onde di separazione.

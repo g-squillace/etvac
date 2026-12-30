@@ -1,0 +1,2257 @@
+<!doctype html>
+<html lang="it" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E Ti Vengo a Cercare 2026 – Siena Music Contest</title>
+    <meta
+      name="description"
+      content="Contest musicale per artisti e band emergenti under 30 a Siena. 12 progetti dal vivo il 28 dicembre 2026 al Teatro dei Rinnovati. Biglietti su prenotazione WhatsApp con donazione minima di 15 euro."
+    />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://etvac.it/" />
+
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <link
+      rel="preload"
+      href="fonts/FormaDJRDisplay-Black.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/FormaDJRDisplay-Medium.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/Inter-Variable.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" as="image" href="img/wave-blue.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="E Ti Vengo a Cercare 2026" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:url" content="https://etvac.it/" />
+    <meta
+      property="og:title"
+      content="E Ti Vengo a Cercare 2026 – Siena Music Contest"
+    />
+    <meta
+      property="og:description"
+      content="12 progetti dal vivo il 28 dicembre 2026 al Teatro dei Rinnovati, Siena. Biglietti su prenotazione, donazione minima 15 euro."
+    />
+    <meta property="og:image" content="https://etvac.it/img/wave-orange.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="E Ti Vengo a Cercare 2026 – Siena Music Contest"
+    />
+    <meta
+      name="twitter:description"
+      content="12 progetti dal vivo il 28 dicembre 2026 al Teatro dei Rinnovati, Siena. Biglietti su prenotazione, donazione minima 15 euro."
+    />
+    <meta name="twitter:image" content="https://etvac.it/img/wave-orange.png" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              orange: "#e85321",
+              yellow: "#eae33a",
+              gray: "#cacaca",
+              blue: "#155da2",
+              ink: "#0a0a0a",
+            },
+            fontFamily: {
+              display: ['"Forma DJR Display"', "system-ui", "sans-serif"],
+              sans: [
+                "Inter",
+                "-apple-system",
+                "BlinkMacSystemFont",
+                '"Segoe UI"',
+                "system-ui",
+                "sans-serif",
+              ],
+            },
+            fontSize: {
+              mega: [
+                "clamp(3.5rem, 16vw, 17rem)",
+                { lineHeight: "0.82", letterSpacing: "-0.03em" },
+              ],
+              hero: [
+                "clamp(2.6rem, 8vw, 9.5rem)",
+                { lineHeight: "0.86", letterSpacing: "-0.025em" },
+              ],
+              jumbo: [
+                "clamp(2.1rem, 6.5vw, 6rem)",
+                { lineHeight: "0.9", letterSpacing: "-0.02em" },
+              ],
+              title: [
+                "clamp(1.7rem, 4vw, 3.6rem)",
+                { lineHeight: "0.95", letterSpacing: "-0.015em" },
+              ],
+              head: [
+                "clamp(1.35rem, 2.4vw, 2.2rem)",
+                { lineHeight: "1.04", letterSpacing: "-0.01em" },
+              ],
+              lead: [
+                "clamp(1.1rem, 1.75vw, 1.6rem)",
+                { lineHeight: "1.5", letterSpacing: "0.015em" },
+              ],
+              body: [
+                "clamp(1rem, 1.15vw, 1.2rem)",
+                { lineHeight: "1.65", letterSpacing: "0.02em" },
+              ],
+              fine: [
+                "clamp(0.82rem, 0.95vw, 1rem)",
+                { lineHeight: "1.55", letterSpacing: "0.035em" },
+              ],
+              eyebrow: [
+                "clamp(0.72rem, 0.85vw, 0.92rem)",
+                { lineHeight: "1.2", letterSpacing: "0.28em" },
+              ],
+            },
+            spacing: {
+              gutter: "clamp(1.25rem, 5vw, 8rem)",
+              section: "clamp(2.75rem, 10vw, 12rem)",
+            },
+            maxWidth: {
+              shell: "min(112rem, 100%)",
+              prose: "68ch",
+            },
+            keyframes: {
+              marquee: {
+                "0%": { transform: "translateX(0)" },
+                "100%": { transform: "translateX(-50%)" },
+              },
+              spin: {
+                to: { transform: "rotate(360deg)" },
+              },
+              drift: {
+                "0%,100%": { transform: "translate3d(0,0,0) scale(1)" },
+                "50%": { transform: "translate3d(2%,-2%,0) scale(1.06)" },
+              },
+              wave: {
+                "0%": { transform: "translateX(0)" },
+                "100%": { transform: "translateX(-50%)" },
+              },
+              floaty: {
+                "0%,100%": { transform: "translateY(0)" },
+                "50%": { transform: "translateY(-1.5%)" },
+              },
+            },
+            animation: {
+              marquee: "marquee 28s linear infinite",
+              "marquee-slow": "marquee 45s linear infinite",
+              "gallery-l": "marquee 55s linear infinite",
+              "gallery-r": "marquee 62s linear infinite reverse",
+              "spin-slow": "spin 26s linear infinite",
+              drift: "drift 18s ease-in-out infinite",
+              wave: "wave 14s linear infinite",
+              "wave-slow": "wave 22s linear infinite",
+              floaty: "floaty 9s ease-in-out infinite",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style type="text/tailwindcss">
+      @font-face {
+        font-family: "Inter";
+        src: url("fonts/Inter-Variable.woff2") format("woff2");
+        font-weight: 100 900;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Forma DJR Display";
+        src: url("fonts/FormaDJRDisplay-Thin.woff2") format("woff2");
+        font-weight: 200;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Forma DJR Display";
+        src: url("fonts/FormaDJRDisplay-Light.woff2") format("woff2");
+        font-weight: 300;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Forma DJR Display";
+        src: url("fonts/FormaDJRDisplay-Regular.woff2") format("woff2");
+        font-weight: 400;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Forma DJR Display";
+        src: url("fonts/FormaDJRDisplay-Medium.woff2") format("woff2");
+        font-weight: 500;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Forma DJR Display";
+        src: url("fonts/FormaDJRDisplay-Bold.woff2") format("woff2");
+        font-weight: 700;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Forma DJR Display";
+        src: url("fonts/FormaDJRDisplay-Black.woff2") format("woff2");
+        font-weight: 900;
+        font-display: swap;
+      }
+
+      :root {
+        --c-orange: #e85321;
+        --c-yellow: #eae33a;
+        --c-blue: #155da2;
+      }
+
+      @keyframes wave {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-50%);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+
+      .op-art {
+        background-image: repeating-linear-gradient(
+          90deg,
+          currentColor 0,
+          currentColor 1.5px,
+          transparent 1.5px,
+          transparent 9px
+        );
+        -webkit-mask-image: radial-gradient(
+          circle at center,
+          #000 70%,
+          transparent 71%
+        );
+        mask-image: radial-gradient(
+          circle at center,
+          #000 70%,
+          transparent 71%
+        );
+      }
+
+      .blur-edge {
+        filter: blur(0.4px) saturate(1.05);
+      }
+
+      .text-stroke {
+        -webkit-text-stroke: clamp(1px, 0.18vw, 2.5px) currentColor;
+        -webkit-text-fill-color: transparent;
+      }
+    </style>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MusicEvent",
+        "name": "E Ti Vengo a Cercare 2026 — Siena Music Contest",
+        "description": "Contest di musica originale per artisti, cantautori e band under 30. Premi discografici, registrazione in studio e promozione.",
+        "startDate": "2026-12-28T21:00:00+01:00",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "url": "https://etvac.it/",
+        "image": "https://etvac.it/img/wave-orange.png",
+        "location": {
+          "@type": "Place",
+          "name": "Teatro dei Rinnovati",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Siena",
+            "addressCountry": "IT"
+          }
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "E Ti Vengo a Cercare",
+          "url": "https://etvac.it/",
+          "email": "info@etvac.it"
+        },
+        "offers": {
+          "@type": "Offer",
+          "name": "Ingresso con donazione minima",
+          "price": "15.00",
+          "priceCurrency": "EUR",
+          "url": "https://etvac.it/#biglietti",
+          "availability": "https://schema.org/InStock",
+          "validThrough": "2026-12-28T19:30:00+01:00"
+        },
+        "performer": [
+          { "@type": "MusicGroup", "name": "Alos" },
+          { "@type": "MusicGroup", "name": "Namarian" },
+          { "@type": "MusicGroup", "name": "Lorenzo Bibbiani" },
+          { "@type": "MusicGroup", "name": "Camilla Vu" },
+          { "@type": "MusicGroup", "name": "Rocco Prudente" },
+          { "@type": "MusicGroup", "name": "Gisy" },
+          { "@type": "MusicGroup", "name": "SG Crew" },
+          { "@type": "MusicGroup", "name": "Davide Di Cicco" },
+          { "@type": "MusicGroup", "name": "Coppola" },
+          { "@type": "MusicGroup", "name": "Alessandro Iris" },
+          { "@type": "MusicGroup", "name": "Blitz 75" },
+          { "@type": "MusicGroup", "name": "Eibi" }
+        ]
+      }
+    </script>
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = '2.0';
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        'script',
+        'https://connect.facebook.net/en_US/fbevents.js'
+      );
+      fbq('init', '1801925830807085');
+      fbq('track', 'PageView');
+    </script>
+  </head>
+
+  <body
+    class="bg-ink font-sans text-white antialiased selection:bg-yellow selection:text-ink"
+  >
+    <noscript
+      ><img
+        height="1"
+        width="1"
+        style="display: none"
+        alt=""
+        src="https://www.facebook.com/tr?id=1801925830807085&amp;ev=PageView&amp;noscript=1"
+    /></noscript>
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-yellow focus:px-5 focus:py-3 focus:text-fine focus:font-bold focus:text-ink"
+      >Salta al contenuto</a
+    >
+
+    <header
+      id="site-header"
+      class="fixed inset-x-0 top-0 z-50 transition-colors duration-300"
+    >
+      <div
+        class="mx-auto flex max-w-shell items-center justify-between px-gutter py-[clamp(0.4rem,1vw,1rem)] lg:justify-end"
+      >
+        <a
+          href="#main"
+          class="shrink-0 lg:hidden"
+          aria-label="E Ti Vengo a Cercare 2026, home"
+        >
+          <img
+            src="img/logo-white.png"
+            alt="E Ti Vengo a Cercare — Siena Music Contest"
+            class="h-[clamp(4.5rem,20vw,6.5rem)] w-auto"
+            width="285"
+            height="108"
+          />
+        </a>
+        <nav
+          aria-label="Navigazione principale"
+          class="flex items-center gap-[clamp(0.9rem,2vw,2.25rem)]"
+        >
+          <a
+            href="#main"
+            class="sr-only focus:not-sr-only focus:rounded-full focus:bg-yellow focus:px-3 focus:py-2 focus:text-ink"
+            >Home</a
+          >
+          <a
+            href="#biglietti"
+            class="hidden text-fine font-bold uppercase tracking-[0.18em] text-gray transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow md:inline"
+            >Biglietti</a
+          >
+          <a
+            href="#finalisti"
+            class="hidden text-fine font-bold uppercase tracking-[0.18em] text-gray transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow md:inline"
+            >Finalisti</a
+          >
+          <a
+            href="#contest"
+            class="hidden text-fine font-bold uppercase tracking-[0.18em] text-gray transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow md:inline"
+            >Il contest</a
+          >
+          <a
+            href="#premi"
+            class="hidden text-fine font-bold uppercase tracking-[0.18em] text-gray transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow md:inline"
+            >Premi</a
+          >
+          <a
+            href="#gallery"
+            class="hidden text-fine font-bold uppercase tracking-[0.18em] text-gray transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow md:inline"
+            >Gallery</a
+          >
+          <a
+            href="#visibilita"
+            class="hidden text-fine font-bold uppercase tracking-[0.18em] text-gray transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow md:inline"
+            >Visibilità</a
+          >
+          <a
+            href="#iscrizioni"
+            class="hidden text-fine font-bold uppercase tracking-[0.18em] text-gray transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow md:inline"
+            >Iscrizioni</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section
+        class="relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden"
+      >
+        <div class="absolute inset-0 -z-10">
+          <img
+            src="img/wave-blue.png"
+            alt=""
+            aria-hidden="true"
+            class="h-full w-full scale-110 object-cover blur-edge motion-safe:animate-drift"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/45"
+          ></div>
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/20 to-blue/20"
+          ></div>
+        </div>
+
+        <div
+          aria-hidden="true"
+          class="op-art pointer-events-none absolute -right-[8%] top-[12%] -z-[5] aspect-square w-[clamp(14rem,34vw,40rem)] text-yellow/70 mix-blend-overlay motion-safe:animate-spin-slow"
+        ></div>
+
+        <div
+          class="mx-auto grid w-full max-w-shell items-center gap-[clamp(2.5rem,5vw,5rem)] px-gutter pb-[clamp(2.5rem,5vw,5rem)] pt-[clamp(7rem,14vw,11rem)] lg:grid-cols-12"
+        >
+          <div class="lg:col-span-7">
+            <p
+              class="mb-[clamp(1.25rem,2.5vw,2.5rem)] flex flex-wrap items-center gap-x-4 gap-y-2 font-display text-eyebrow font-bold uppercase text-yellow"
+            >
+              <span>Siena Music Contest</span>
+              <span aria-hidden="true" class="text-gray/60">●</span>
+              <span class="text-white">Edizione 2026</span>
+            </p>
+
+            <h1 class="font-black uppercase leading-[0.82]">
+              <span class="block font-display text-hero text-white"
+                >E Ti Vengo</span
+              >
+              <span class="block font-display text-hero text-stroke text-white"
+                >a Cercare</span
+              >
+              <span
+                class="mt-[clamp(0.5rem,1vw,1rem)] block font-display text-mega text-orange"
+                >2026</span
+              >
+            </h1>
+
+            <p
+              class="mt-[clamp(1.5rem,3vw,2.5rem)] max-w-prose text-lead font-normal text-gray"
+            >
+              Il contest di musica originale dedicato ad artisti, cantautori e
+              band
+              <span class="font-medium text-white">under 30</span>. Porta la tua
+              canzone sul palco del Teatro dei Rinnovati e falla ascoltare a chi
+              può fare la differenza.
+            </p>
+
+            <div
+              class="mt-[clamp(2rem,3.5vw,3rem)] flex flex-col flex-wrap items-start gap-[clamp(0.75rem,1.2vw,1.25rem)] sm:flex-row sm:items-center"
+            >
+              <a
+                href="#biglietti"
+                class="inline-flex min-h-[44px] items-center gap-3 rounded-full bg-orange px-[clamp(1.5rem,2.2vw,2.5rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-yellow hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-yellow"
+              >
+                Prenota il biglietto
+                <span aria-hidden="true">→</span>
+              </a>
+              <a
+                href="#finalisti"
+                class="inline-flex min-h-[44px] items-center rounded-full border border-white/30 px-[clamp(1.5rem,2.2vw,2.5rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-medium uppercase tracking-[0.2em] text-white transition hover:border-white hover:bg-white hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-white"
+              >
+                I 12 finalisti
+              </a>
+            </div>
+
+            <dl
+              class="mt-[clamp(2.5rem,4vw,4rem)] grid max-w-3xl grid-cols-2 gap-[clamp(1rem,2vw,2rem)] border-t border-white/15 pt-[clamp(1.5rem,2.5vw,2.5rem)] lg:grid-cols-4"
+            >
+              <div>
+                <dt
+                  class="font-display text-eyebrow font-bold uppercase text-gray"
+                >
+                  Data
+                </dt>
+                <dd class="mt-1 font-display text-head font-bold text-white">
+                  28 Dic 2026
+                </dd>
+              </div>
+              <div>
+                <dt
+                  class="font-display text-eyebrow font-bold uppercase text-gray"
+                >
+                  Luogo
+                </dt>
+                <dd class="mt-1 font-display text-head font-bold text-white">
+                  Teatro dei Rinnovati
+                </dd>
+              </div>
+              <div>
+                <dt
+                  class="font-display text-eyebrow font-bold uppercase text-gray"
+                >
+                  Finalisti
+                </dt>
+                <dd class="mt-1 font-display text-head font-bold text-yellow">
+                  12 progetti dal vivo
+                </dd>
+              </div>
+              <div>
+                <dt
+                  class="font-display text-eyebrow font-bold uppercase text-gray"
+                >
+                  Ingresso
+                </dt>
+                <dd class="mt-1 font-display text-head font-bold text-white">
+                  Donazione da 15 €
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div
+              class="relative mx-auto w-full max-w-[32rem] motion-safe:animate-floaty"
+            >
+              <figure
+                class="group relative aspect-[4/5] w-full overflow-hidden rounded-[clamp(1.5rem,2.5vw,2.5rem)] border border-white/15 shadow-2xl shadow-black/40"
+              >
+                <img
+                  src="img/hero/026.jpg"
+                  alt="Artista sul palco di E Ti Vengo a Cercare"
+                  class="h-full w-full scale-105 object-cover motion-safe:animate-drift"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent"
+                ></div>
+                <figcaption
+                  class="absolute inset-x-0 bottom-0 p-[clamp(1rem,2vw,1.75rem)] text-fine font-medium uppercase tracking-wide text-white/90"
+                >
+                  Live · Teatro dei Rinnovati
+                </figcaption>
+              </figure>
+              <img
+                src="img/logo-white.png"
+                alt=""
+                aria-hidden="true"
+                class="absolute -left-[clamp(1.5rem,4vw,3.5rem)] -top-[clamp(3.5rem,8vw,7rem)] hidden w-[clamp(16rem,34vw,26rem)] drop-shadow-[0_4px_16px_rgba(0,0,0,0.55)] lg:block"
+                width="285"
+                height="108"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div
+        id="marquee"
+        class="overflow-hidden bg-yellow py-[clamp(0.6rem,1vw,1rem)] text-ink"
+      >
+        <div
+          class="flex w-max animate-marquee whitespace-nowrap will-change-transform"
+          aria-hidden="true"
+        >
+          <span
+            class="flex items-center font-display text-[clamp(1.5rem,3.5vw,3rem)] font-black uppercase tracking-tight"
+          >
+            <span class="px-6">Musica originale</span
+            ><span class="px-6 text-ink">✦</span>
+            <span class="px-6">Under 30</span
+            ><span class="px-6 text-ink">✦</span>
+            <span class="px-6">Artisti · Cantautori · Band</span
+            ><span class="px-6 text-ink">✦</span>
+            <span class="px-6">Teatro dei Rinnovati</span
+            ><span class="px-6 text-ink">✦</span>
+          </span>
+          <span
+            class="flex items-center font-display text-[clamp(1.5rem,3.5vw,3rem)] font-black uppercase tracking-tight"
+          >
+            <span class="px-6">Musica originale</span
+            ><span class="px-6 text-ink">✦</span>
+            <span class="px-6">Under 30</span
+            ><span class="px-6 text-ink">✦</span>
+            <span class="px-6">Artisti · Cantautori · Band</span
+            ><span class="px-6 text-ink">✦</span>
+            <span class="px-6">Teatro dei Rinnovati</span
+            ><span class="px-6 text-ink">✦</span>
+          </span>
+        </div>
+      </div>
+
+      <section
+        id="finalisti"
+        class="relative overflow-hidden bg-orange py-section text-ink scroll-mt-24"
+      >
+        <div class="absolute inset-0 -z-10">
+          <img
+            src="img/wave-orange.png"
+            alt=""
+            aria-hidden="true"
+            class="h-full w-full scale-110 object-cover opacity-50 mix-blend-multiply blur-edge motion-safe:animate-drift"
+            loading="lazy"
+          />
+        </div>
+        <div
+          aria-hidden="true"
+          class="op-art pointer-events-none absolute -left-[10%] top-[8%] aspect-square w-[clamp(11rem,24vw,28rem)] text-ink/20 motion-safe:animate-spin-slow"
+        ></div>
+        <div class="relative mx-auto max-w-shell px-gutter">
+          <div class="mx-auto max-w-prose text-center">
+            <p class="font-display text-eyebrow font-bold uppercase text-ink">
+              Finalisti 2026
+            </p>
+            <h2
+              class="mt-[clamp(1rem,1.5vw,1.5rem)] font-display text-jumbo font-black uppercase leading-[0.9]"
+            >
+              12 progetti dal vivo
+            </h2>
+            <p
+              class="mt-[clamp(1.25rem,2vw,2rem)] text-lead font-medium text-ink/90"
+            >
+              Questi sono gli artisti selezionati che saliranno sul palco del
+              Teatro dei Rinnovati il 28 dicembre 2026.
+            </p>
+          </div>
+
+          <ul
+            class="mt-[clamp(2.5rem,5vw,5rem)] text-center font-display text-[clamp(1.5rem,5.5vw,4.5rem)] font-black uppercase leading-[1.02] tracking-tight [overflow-wrap:anywhere]"
+          >
+            <li>Alos</li>
+            <li>Namarian</li>
+            <li>Lorenzo Bibbiani</li>
+            <li>Camilla Vu</li>
+            <li>Rocco Prudente</li>
+            <li>Gisy</li>
+            <li>SG Crew</li>
+            <li>Davide Di Cicco</li>
+            <li>Coppola</li>
+            <li>Alessandro Iris</li>
+            <li>Blitz 75</li>
+            <li>Eibi</li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        id="biglietti"
+        class="relative overflow-hidden bg-blue py-section text-white scroll-mt-24"
+      >
+        <div class="absolute inset-0 -z-10 opacity-25">
+          <img
+            src="img/wave-amber.png"
+            alt=""
+            aria-hidden="true"
+            class="h-full w-full scale-110 object-cover mix-blend-soft-light blur-edge motion-safe:animate-drift"
+            loading="lazy"
+          />
+        </div>
+        <div
+          class="relative mx-auto grid max-w-shell gap-[clamp(2rem,4vw,4rem)] px-gutter lg:grid-cols-12"
+        >
+          <div class="lg:col-span-5">
+            <p
+              class="font-display text-eyebrow font-bold uppercase text-yellow"
+            >
+              Biglietti
+            </p>
+            <h2
+              class="mt-[clamp(1rem,1.5vw,1.5rem)] font-display text-jumbo font-black uppercase leading-[0.9]"
+            >
+              Prenota il tuo posto
+            </h2>
+            <p class="mt-[clamp(1.25rem,2vw,2rem)] text-lead text-white/90">
+              Si entra con una
+              <span class="font-bold text-yellow"
+                >donazione minima di 15 euro</span
+              >. Le prenotazioni restano aperte fino a esaurimento posti.
+            </p>
+
+            <a
+              href="https://wa.me/39335459547?text=Salve%2C%20vorrei%20prenotare%20i%20biglietti%20per%20E%20Ti%20Vengo%20a%20Cercare%202026.%20Nominativi%3A%20"
+              target="_blank"
+              rel="noopener"
+              class="mt-[clamp(1.75rem,2.5vw,2.5rem)] inline-flex min-h-[44px] items-center gap-3 rounded-full bg-yellow px-[clamp(1.5rem,2.2vw,2.5rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-yellow"
+            >
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                class="h-[1.5em] w-[1.5em] shrink-0"
+              >
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Prenota su WhatsApp
+            </a>
+
+            <p class="mt-[clamp(1.25rem,2vw,1.75rem)] text-body text-white/85">
+              Oppure scrivi tu al
+              <a
+                href="https://wa.me/39335459547"
+                target="_blank"
+                rel="noopener"
+                class="font-bold text-white underline decoration-white/40 underline-offset-4 transition hover:text-yellow hover:decoration-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >+39 335 459 547</a
+              >
+              indicando i nominativi degli acquirenti: a ogni prenotato viene
+              assegnato un posto in teatro al momento della prenotazione.
+            </p>
+            <p class="mt-[clamp(0.75rem,1.2vw,1.25rem)] text-body text-white/85">
+              Per qualsiasi informazione:
+              <a
+                href="mailto:assarturopratelli.eventi@gmail.com"
+                class="font-bold text-white underline decoration-white/40 underline-offset-4 transition hover:text-yellow hover:decoration-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow [overflow-wrap:anywhere]"
+                >assarturopratelli.eventi@gmail.com</a
+              >
+            </p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <ol class="space-y-[clamp(0.85rem,1.4vw,1.35rem)]">
+              <li class="rounded-[clamp(1rem,1.6vw,1.75rem)] bg-ink/30 p-[clamp(1.25rem,2.2vw,2.25rem)] ring-1 ring-white/15">
+                <p class="font-display text-eyebrow font-bold uppercase text-white">Passo 1 — Prenota</p>
+                <p class="mt-[clamp(0.5rem,0.9vw,0.9rem)] text-body text-white/90">
+                  Manda un messaggio WhatsApp al +39 335 459 547 con i nominativi
+                  degli acquirenti. Il posto in teatro viene assegnato al momento
+                  della prenotazione.
+                </p>
+              </li>
+              <li class="rounded-[clamp(1rem,1.6vw,1.75rem)] bg-ink/30 p-[clamp(1.25rem,2.2vw,2.25rem)] ring-1 ring-white/15">
+                <p class="font-display text-eyebrow font-bold uppercase text-white">Passo 2 — Fai la donazione</p>
+                <p class="mt-[clamp(0.5rem,0.9vw,0.9rem)] text-body text-white/90">
+                  In contanti al momento del ritiro, oppure con bonifico
+                  istantaneo all’IBAN dell’Associazione Arturo Pratelli
+                  <span
+                    class="font-bold tracking-wide text-white [overflow-wrap:anywhere]"
+                    >IT52Q0707572051000000725297</span
+                  >, con causale “NOME COGNOME — numero X biglietti ETVAC26”.
+                </p>
+              </li>
+              <li class="rounded-[clamp(1rem,1.6vw,1.75rem)] bg-ink/30 p-[clamp(1.25rem,2.2vw,2.25rem)] ring-1 ring-white/15">
+                <p class="font-display text-eyebrow font-bold uppercase text-white">Passo 3 — Ritira i biglietti</p>
+                <p class="mt-[clamp(0.5rem,0.9vw,0.9rem)] text-body text-white/90">
+                  Il ritiro di persona serve anche a chi ha già fatto il
+                  bonifico: senza biglietto in mano non si entra.
+                </p>
+                <ul
+                  class="mt-[clamp(0.85rem,1.4vw,1.35rem)] space-y-[clamp(0.6rem,1vw,1rem)] text-body text-white/90"
+                >
+                  <li>
+                    <span class="font-bold text-yellow"
+                      >22 dicembre, 18:00 – 21:00</span
+                    ><br />
+                    Associazione Arturo Pratelli, via Tommaso Pendola 60, Siena
+                  </li>
+                  <li>
+                    <span class="font-bold text-yellow"
+                      >27 dicembre, 16:30 – 19:00</span
+                    ><br />
+                    Biglietteria del Teatro dei Rinnovati
+                  </li>
+                  <li>
+                    <span class="font-bold text-yellow"
+                      >28 dicembre, 10:00 – 13:00 e 17:00 – 20:30</span
+                    ><br />
+                    Biglietteria del Teatro dei Rinnovati
+                  </li>
+                </ul>
+              </li>
+            </ol>
+
+            <p
+              class="mt-[clamp(1.25rem,2vw,1.75rem)] rounded-[clamp(1rem,1.6vw,1.75rem)] border-2 border-yellow/70 bg-ink/40 p-[clamp(1.25rem,2.2vw,2.25rem)] text-body text-white"
+            >
+              <span class="font-bold uppercase text-yellow">Attenzione:</span>
+              chi ha prenotato ma non ha completato l’acquisto entro le ore 19:30
+              del 28 dicembre 2026 perde la priorità sul posto assegnato, e potrà
+              entrare solo se restano posti liberi.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contest"
+        class="relative overflow-hidden bg-ink py-section scroll-mt-24"
+      >
+        <div
+          class="mx-auto grid max-w-shell gap-[clamp(2rem,5vw,5rem)] px-gutter lg:grid-cols-12"
+        >
+          <div class="lg:col-span-7">
+            <p
+              class="font-display text-eyebrow font-bold uppercase text-yellow"
+            >
+              Il contest
+            </p>
+            <h2
+              class="mt-[clamp(1rem,1.5vw,1.5rem)] font-display text-jumbo font-black uppercase"
+            >
+              Il talento emergente<br />
+              <span class="text-stroke text-white">sul palco</span> che conta
+            </h2>
+          </div>
+          <div
+            class="space-y-[clamp(1.25rem,2vw,2rem)] text-body text-gray lg:col-span-5 lg:pt-[clamp(1rem,3vw,4rem)]"
+          >
+            <p>
+              Hai una canzone originale da far ascoltare al pubblico e ai
+              professionisti del settore?
+              <span class="font-medium text-white"
+                >E Ti Vengo a Cercare 2026</span
+              >
+              è il contest musicale che valorizza il talento emergente e offre
+              concrete opportunità di crescita artistica e professionale.
+            </p>
+            <p>
+              Sul prestigioso palco del
+              <span class="font-medium text-white"
+                >Teatro dei Rinnovati di Siena</span
+              >, dodici progetti selezionati si sfideranno dal vivo davanti a una
+              giuria composta da professionisti della musica e dello spettacolo.
+            </p>
+          </div>
+        </div>
+
+        <div class="mx-auto mt-section max-w-shell px-gutter">
+          <div
+            class="grid items-center gap-[clamp(2rem,5vw,5rem)] lg:grid-cols-2"
+          >
+            <div
+              class="relative overflow-hidden rounded-[clamp(1.5rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/wave-orange.png"
+                alt="Visualizzazione astratta di onde sonore nei colori del contest"
+                class="aspect-[16/10] w-full scale-110 object-cover blur-edge motion-safe:animate-drift lg:aspect-[4/5]"
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <p
+                class="font-display text-eyebrow font-bold uppercase text-yellow"
+              >
+                La giuria
+              </p>
+              <h2
+                class="mt-[clamp(1rem,1.5vw,1.5rem)] font-display text-title font-black uppercase"
+              >
+                Una giuria di professionisti del settore musicale
+              </h2>
+              <p class="mt-[clamp(1rem,1.5vw,1.5rem)] text-body text-gray">
+                Le esibizioni saranno valutate da una giuria qualificata. La
+                classifica finale decreterà i vincitori dei premi ufficiali del
+                contest.
+              </p>
+              <ul
+                class="mt-[clamp(1.5rem,2.5vw,2.5rem)] grid gap-px overflow-hidden rounded-2xl bg-white/15 sm:grid-cols-2"
+              >
+                <li class="bg-ink p-[clamp(1.1rem,1.6vw,1.75rem)]">
+                  <span class="font-display text-head font-bold text-yellow"
+                    >01</span
+                  >
+                  <p class="mt-2 text-body font-medium text-white">
+                    Docenti di scuole di musica
+                  </p>
+                </li>
+                <li class="bg-ink p-[clamp(1.1rem,1.6vw,1.75rem)]">
+                  <span class="font-display text-head font-bold text-yellow"
+                    >02</span
+                  >
+                  <p class="mt-2 text-body font-medium text-white">
+                    Produttori musicali
+                  </p>
+                </li>
+                <li class="bg-ink p-[clamp(1.1rem,1.6vw,1.75rem)]">
+                  <span class="font-display text-head font-bold text-yellow"
+                    >03</span
+                  >
+                  <p class="mt-2 text-body font-medium text-white">
+                    Musicisti professionisti
+                  </p>
+                </li>
+                <li class="bg-ink p-[clamp(1.1rem,1.6vw,1.75rem)]">
+                  <span class="font-display text-head font-bold text-yellow"
+                    >04</span
+                  >
+                  <p class="mt-2 text-body font-medium text-white">
+                    Manager ed esperti dell'industria
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="premi"
+        class="relative overflow-hidden bg-orange py-section text-ink"
+      >
+        <div
+          aria-hidden="true"
+          class="op-art pointer-events-none absolute -left-[10%] -top-[10%] aspect-square w-[clamp(16rem,30vw,34rem)] text-ink/20 motion-safe:animate-spin-slow"
+        ></div>
+        <div class="relative mx-auto max-w-shell px-gutter">
+          <div
+            class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between"
+          >
+            <div>
+              <p class="font-display text-eyebrow font-bold uppercase text-ink">
+                I premi
+              </p>
+              <h2
+                class="mt-[clamp(0.75rem,1.5vw,1.5rem)] font-display text-jumbo font-black uppercase"
+              >
+                Premi
+              </h2>
+            </div>
+            <p class="max-w-prose text-body font-medium text-ink">
+              Opportunità concrete per trasformare il tuo brano in un progetto
+              pronto a raggiungere il pubblico.
+            </p>
+          </div>
+
+          <div
+            class="mt-[clamp(2.5rem,4vw,4rem)] grid gap-[clamp(1rem,1.5vw,1.5rem)] [perspective:1400px] lg:grid-cols-3"
+          >
+            <article
+              data-tilt
+              class="flex flex-col rounded-[clamp(1.25rem,2vw,2rem)] bg-ink p-[clamp(1.5rem,2.2vw,2.5rem)] text-white lg:row-span-2 lg:justify-between transition-transform duration-200 ease-out will-change-transform [transform-style:preserve-3d]"
+            >
+              <div>
+                <span class="text-[clamp(2.5rem,5vw,4.5rem)]" aria-hidden="true"
+                  >🏆</span
+                >
+                <h3
+                  class="mt-4 font-display text-eyebrow font-bold uppercase text-yellow"
+                >
+                  Primo premio
+                </h3>
+                <p
+                  class="mt-3 font-display text-head font-black uppercase leading-[1.02] [overflow-wrap:anywhere]"
+                >
+                  3 giorni di registrazione professionale
+                </p>
+              </div>
+              <p class="mt-[clamp(1.5rem,2vw,2rem)] text-body text-gray">
+                Tre giorni in uno studio di registrazione professionale per dare
+                al tuo brano la forma definitiva.
+              </p>
+            </article>
+
+            <article
+              data-tilt
+              class="flex flex-col rounded-[clamp(1.25rem,2vw,2rem)] bg-yellow p-[clamp(1.5rem,2.2vw,2.5rem)] text-ink transition-transform duration-200 ease-out will-change-transform [transform-style:preserve-3d]"
+            >
+              <span class="text-[clamp(2rem,4vw,3.5rem)]" aria-hidden="true"
+                >🥈</span
+              >
+              <h3
+                class="mt-3 font-display text-eyebrow font-bold uppercase text-ink/70"
+              >
+                Secondo premio
+              </h3>
+              <p
+                class="mt-2 font-display text-head font-black uppercase leading-[0.98]"
+              >
+                Incisione in presa diretta
+              </p>
+              <p class="mt-3 text-body text-ink/80">
+                Registrazione del brano vincitore in presa diretta in studio
+                professionale, con videoregistrazione della live session
+                realizzata da un videomaker professionista.
+              </p>
+            </article>
+
+            <article
+              data-tilt
+              class="flex flex-col rounded-[clamp(1.25rem,2vw,2rem)] bg-gray p-[clamp(1.5rem,2.2vw,2.5rem)] text-ink transition-transform duration-200 ease-out will-change-transform [transform-style:preserve-3d]"
+            >
+              <span class="text-[clamp(2rem,4vw,3.5rem)]" aria-hidden="true"
+                >🥉</span
+              >
+              <h3
+                class="mt-3 font-display text-eyebrow font-bold uppercase text-ink"
+              >
+                Terzo premio
+              </h3>
+              <p
+                class="mt-2 font-display text-head font-black uppercase leading-[0.98]"
+              >
+                Buono da 500€
+              </p>
+              <p class="mt-3 text-body text-ink/70">
+                Da utilizzare presso Checcacci Strumenti Musicali, a Siena.
+              </p>
+            </article>
+
+            <article
+              data-tilt
+              class="flex flex-col rounded-[clamp(1.25rem,2vw,2rem)] bg-blue p-[clamp(1.5rem,2.2vw,2.5rem)] text-white lg:col-span-1 transition-transform duration-200 ease-out will-change-transform [transform-style:preserve-3d]"
+            >
+              <span class="text-[clamp(2rem,4vw,3.5rem)]" aria-hidden="true"
+                >🎵</span
+              >
+              <h3
+                class="mt-3 font-display text-eyebrow font-bold uppercase text-yellow"
+              >
+                Premio discografico
+              </h3>
+              <p
+                class="mt-2 font-display text-head font-black uppercase leading-[0.98]"
+              >
+                Etichetta Oltresound
+              </p>
+              <p class="mt-3 text-body text-white/85">
+                Produzione, promozione e distribuzione del brano attraverso
+                l'etichetta discografica Oltresound.
+              </p>
+            </article>
+
+            <article
+              data-tilt
+              class="flex flex-col rounded-[clamp(1.25rem,2vw,2rem)] bg-ink p-[clamp(1.5rem,2.2vw,2.5rem)] text-white transition-transform duration-200 ease-out will-change-transform [transform-style:preserve-3d]"
+            >
+              <span class="text-[clamp(2rem,4vw,3.5rem)]" aria-hidden="true"
+                >✍️</span
+              >
+              <h3
+                class="mt-3 font-display text-eyebrow font-bold uppercase text-yellow"
+              >
+                Premio della critica
+              </h3>
+              <p
+                class="mt-2 font-display text-head font-black uppercase leading-[0.98]"
+              >
+                Miglior testo originale
+              </p>
+              <p class="mt-3 text-body text-gray">
+                Assegnato al miglior testo originale, scelto da una giuria
+                composta da cantautori e giornalisti specializzati nel settore
+                musicale.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="gallery"
+        class="relative overflow-hidden bg-ink py-section scroll-mt-24"
+      >
+        <div class="mx-auto mb-[clamp(2.5rem,4vw,4rem)] max-w-shell px-gutter">
+          <div
+            class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between"
+          >
+            <div>
+              <p
+                class="font-display text-eyebrow font-bold uppercase text-yellow"
+              >
+                Gallery
+              </p>
+              <h2
+                class="mt-[clamp(0.75rem,1.5vw,1.5rem)] font-display text-jumbo font-black uppercase"
+              >
+                Le edizioni<br /><span class="text-stroke text-white"
+                  >sul palco</span
+                >
+              </h2>
+            </div>
+            <p class="max-w-prose text-body text-gray">
+              Immagini dal vivo delle scorse edizioni del contest. Clicca su una
+              foto per aprirla a tutto schermo.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-[clamp(0.6rem,1vw,1rem)]">
+          <div class="relative overflow-hidden">
+            <ul
+              data-marquee
+              class="flex h-[clamp(7rem,17vw,16rem)] w-max items-stretch gap-[clamp(0.6rem,1vw,1rem)] motion-safe:animate-gallery-l hover:[animation-play-state:paused]"
+            >
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/011.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/011.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/016.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/016.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/027.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/027.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/030.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/030.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/037.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/037.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/064.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/064.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/081.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/081.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/094.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/094.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/098.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/098.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div class="relative overflow-hidden">
+            <ul
+              data-marquee
+              class="flex h-[clamp(7rem,17vw,16rem)] w-max items-stretch gap-[clamp(0.6rem,1vw,1rem)] motion-safe:animate-gallery-r hover:[animation-play-state:paused]"
+            >
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/154.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/154.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/186.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/186.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/209.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/209.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/237.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/237.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1575.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1575.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1580.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1580.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1587.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1587.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1596.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1596.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1600.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1600.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div class="relative overflow-hidden">
+            <ul
+              data-marquee
+              class="flex h-[clamp(7rem,17vw,16rem)] w-max items-stretch gap-[clamp(0.6rem,1vw,1rem)] motion-safe:animate-gallery-l hover:[animation-play-state:paused]"
+            >
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1604.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1604.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1610.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1610.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1617.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1617.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1758.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1758.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1760.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1760.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1761.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1761.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1762.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1762.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+              <li class="shrink-0">
+                <button
+                  type="button"
+                  data-gallery-item
+                  data-full="img/gallery/Brembilla-1763.jpg"
+                  data-caption="E Ti Vengo a Cercare — Live"
+                  class="group block h-full overflow-hidden rounded-[clamp(0.6rem,1.2vw,1.1rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="img/gallery/Brembilla-1763.jpg"
+                    alt="Foto live E Ti Vengo a Cercare"
+                    loading="lazy"
+                    class="h-full w-auto object-cover transition duration-500 group-hover:brightness-110"
+                  />
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="edizioni"
+        class="relative overflow-hidden bg-ink py-section scroll-mt-24"
+      >
+        <div class="mx-auto max-w-shell px-gutter">
+          <div class="max-w-prose">
+            <p
+              class="font-display text-eyebrow font-bold uppercase text-yellow"
+            >
+              Le scorse edizioni
+            </p>
+            <h2
+              class="mt-[clamp(0.75rem,1.5vw,1.5rem)] font-display text-jumbo font-black uppercase leading-[0.9]"
+            >
+              Rivivi i live
+            </h2>
+            <p
+              class="mt-[clamp(1rem,2vw,1.75rem)] text-lead font-normal text-gray"
+            >
+              Le serate finali delle edizioni 2024 e 2023, direttamente dal
+              palco del contest.
+            </p>
+          </div>
+
+          <div
+            class="mt-[clamp(2rem,4vw,4rem)] grid gap-[clamp(1.25rem,2.5vw,2.5rem)] lg:grid-cols-2"
+          >
+            <figure class="flex flex-col gap-[clamp(0.75rem,1.5vw,1.25rem)]">
+              <div
+                class="relative aspect-video overflow-hidden rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white/[0.04]"
+              >
+                <button
+                  type="button"
+                  data-video="9cfY0apCws4"
+                  aria-label="Riproduci il video dell'edizione 2024 su YouTube"
+                  class="group absolute inset-0 h-full w-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="https://i.ytimg.com/vi/9cfY0apCws4/hqdefault.jpg"
+                    alt=""
+                    loading="lazy"
+                    class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:brightness-110 motion-reduce:transition-none"
+                  />
+                  <span
+                    aria-hidden="true"
+                    class="absolute inset-0 flex items-center justify-center bg-ink/30 transition group-hover:bg-ink/10 motion-reduce:transition-none"
+                  >
+                    <span
+                      class="flex h-[clamp(3.5rem,6vw,5rem)] w-[clamp(3.5rem,6vw,5rem)] items-center justify-center rounded-full bg-orange text-white transition group-hover:scale-110 motion-reduce:transform-none motion-reduce:transition-none"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        class="ml-1 h-1/2 w-1/2"
+                      >
+                        <path d="M8 5v14l11-7z" />
+                      </svg>
+                    </span>
+                  </span>
+                </button>
+              </div>
+              <figcaption
+                class="font-display text-head font-bold uppercase tracking-wide text-white"
+              >
+                Edizione 2024
+              </figcaption>
+            </figure>
+
+            <figure class="flex flex-col gap-[clamp(0.75rem,1.5vw,1.25rem)]">
+              <div
+                class="relative aspect-video overflow-hidden rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white/[0.04]"
+              >
+                <button
+                  type="button"
+                  data-video="mZtvN6Ro7Hk"
+                  aria-label="Riproduci il video dell'edizione 2023 su YouTube"
+                  class="group absolute inset-0 h-full w-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow"
+                >
+                  <img
+                    src="https://i.ytimg.com/vi/mZtvN6Ro7Hk/hqdefault.jpg"
+                    alt=""
+                    loading="lazy"
+                    class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:brightness-110 motion-reduce:transition-none"
+                  />
+                  <span
+                    aria-hidden="true"
+                    class="absolute inset-0 flex items-center justify-center bg-ink/30 transition group-hover:bg-ink/10 motion-reduce:transition-none"
+                  >
+                    <span
+                      class="flex h-[clamp(3.5rem,6vw,5rem)] w-[clamp(3.5rem,6vw,5rem)] items-center justify-center rounded-full bg-orange text-white transition group-hover:scale-110 motion-reduce:transform-none motion-reduce:transition-none"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        class="ml-1 h-1/2 w-1/2"
+                      >
+                        <path d="M8 5v14l11-7z" />
+                      </svg>
+                    </span>
+                  </span>
+                </button>
+              </div>
+              <figcaption
+                class="font-display text-head font-bold uppercase tracking-wide text-white"
+              >
+                Edizione 2023
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="visibilita"
+        class="relative overflow-hidden bg-blue py-section text-white scroll-mt-24"
+      >
+        <div class="absolute inset-0 -z-10 opacity-30">
+          <img
+            src="img/wave-amber.png"
+            alt=""
+            aria-hidden="true"
+            class="h-full w-full scale-110 object-cover mix-blend-soft-light blur-edge motion-safe:animate-drift"
+            loading="lazy"
+          />
+        </div>
+        <div
+          class="mx-auto grid max-w-shell items-center gap-[clamp(2rem,4vw,4rem)] px-gutter lg:grid-cols-2"
+        >
+          <div class="min-w-0">
+            <p
+              class="font-display text-eyebrow font-bold uppercase text-yellow"
+            >
+              Visibilità
+            </p>
+            <h2
+              class="mt-[clamp(1rem,1.5vw,1.5rem)] font-display text-[clamp(1.8rem,4.5vw,3.8rem)] font-black uppercase leading-[0.95] [overflow-wrap:anywhere]"
+            >
+              Un'opportunità di visibilità concreta
+            </h2>
+          </div>
+          <div
+            class="space-y-[clamp(1.25rem,2vw,2rem)] text-lead text-white/90"
+          >
+            <p>
+              Le
+              <span class="font-bold text-yellow">canzoni finaliste</span>
+              saranno diffuse nei
+              <span class="font-bold text-white"
+                >93 supermercati Famila, Famila Market e Super A&amp;O della
+                rete Etruria Retail</span
+              >
+              dal 1° gennaio al 30 giugno 2027.
+            </p>
+            <p class="text-body text-white/75">
+              Una significativa occasione di ascolto e promozione sul
+              territorio, davanti a migliaia di persone ogni giorno.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="iscrizioni"
+        class="relative overflow-hidden bg-yellow py-section text-ink scroll-mt-24"
+      >
+        <div class="mx-auto max-w-shell px-gutter">
+          <div
+            class="grid gap-[clamp(2rem,4vw,4rem)] lg:grid-cols-12 lg:items-end"
+          >
+            <div class="lg:col-span-7">
+              <p class="font-display text-eyebrow font-bold uppercase text-ink">
+                Iscrizioni aperte
+              </p>
+              <h2
+                class="mt-[clamp(1rem,1.5vw,1.5rem)] font-display text-jumbo font-black uppercase leading-[0.9]"
+              >
+                Candidature fino al<br />
+                <span class="text-blue">15 novembre 2026</span>
+              </h2>
+            </div>
+            <div class="lg:col-span-5">
+              <p class="text-body text-ink/80">
+                Le candidature sono aperte fino alle ore 23:59 del 15 novembre
+                2026. Consulta il regolamento ufficiale.
+              </p>
+              <div class="mt-[clamp(1.5rem,2vw,2rem)]">
+                <a
+                  href="docs/regolamento-etvac-2026.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex min-h-[44px] items-center justify-center rounded-full border-2 border-ink px-[clamp(1.75rem,2.5vw,3rem)] py-[clamp(0.85rem,1vw,1.15rem)] text-body font-bold uppercase tracking-[0.2em] text-ink transition hover:bg-ink hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink"
+                >
+                  Regolamento
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="partner"
+        class="relative overflow-hidden bg-ink py-section scroll-mt-24"
+      >
+        <div class="mx-auto max-w-shell px-gutter">
+          <div class="max-w-prose">
+            <p
+              class="font-display text-eyebrow font-bold uppercase text-yellow"
+            >
+              Partner
+            </p>
+            <h2
+              class="mt-[clamp(0.75rem,1.5vw,1.5rem)] font-display text-jumbo font-black uppercase leading-[0.9]"
+            >
+              Con il sostegno di
+            </h2>
+          </div>
+
+          <ul
+            class="mt-[clamp(2rem,4vw,4rem)] flex flex-wrap justify-start gap-[clamp(1rem,2vw,2rem)]"
+          >
+            <li
+              class="flex w-[clamp(15rem,30vw,22rem)] items-center justify-center rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white p-[clamp(1.25rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/partners/famila-ao.png"
+                alt="Famila Super A&amp;O — Etruria Retail"
+                loading="lazy"
+                class="h-[clamp(3.5rem,7vw,6rem)] w-auto object-contain"
+                width="1000"
+                height="466"
+              />
+            </li>
+            <li
+              class="flex w-[clamp(15rem,30vw,22rem)] items-center justify-center rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white p-[clamp(1.25rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/partners/bancacentro.png"
+                alt="Bancacentro"
+                loading="lazy"
+                class="h-[clamp(3.5rem,7vw,6rem)] w-auto object-contain"
+                width="912"
+                height="225"
+              />
+            </li>
+            <li
+              class="flex w-[clamp(15rem,30vw,22rem)] items-center justify-center rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white p-[clamp(1.25rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/partners/enegan.png"
+                alt="Enegan Energy partner"
+                loading="lazy"
+                class="h-[clamp(3.5rem,7vw,6rem)] w-auto object-contain"
+                width="1000"
+                height="262"
+              />
+            </li>
+            <li
+              class="flex w-[clamp(15rem,30vw,22rem)] items-center justify-center rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white p-[clamp(1.25rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/partners/generali-pratelli-magni-fusi.png"
+                alt="Generali — Pratelli Magni Fusi, agenti di assicurazione"
+                loading="lazy"
+                class="h-[clamp(3.5rem,7vw,6rem)] w-auto object-contain"
+                width="800"
+                height="362"
+              />
+            </li>
+            <li
+              class="flex w-[clamp(15rem,30vw,22rem)] items-center justify-center rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white p-[clamp(1.25rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/partners/athena-hotel.png"
+                alt="Athena Hotel Siena"
+                loading="lazy"
+                class="h-[clamp(4.5rem,9vw,7.5rem)] w-auto object-contain"
+                width="423"
+                height="520"
+              />
+            </li>
+            <li
+              class="flex w-[clamp(15rem,30vw,22rem)] items-center justify-center rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white p-[clamp(1.25rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/partners/scotti-ugo.png"
+                alt="Scotti Ugo Automobili"
+                loading="lazy"
+                class="h-[clamp(3.5rem,7vw,6rem)] w-auto object-contain"
+                width="1152"
+                height="300"
+              />
+            </li>
+            <li
+              class="flex w-[clamp(15rem,30vw,22rem)] items-center justify-center rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white p-[clamp(1.25rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/partners/sbf-brogi.png"
+                alt="SBF Brogi — Beverage &amp; Food"
+                loading="lazy"
+                class="h-[clamp(3.5rem,7vw,6rem)] w-auto object-contain"
+                width="919"
+                height="300"
+              />
+            </li>
+            <li
+              class="flex w-[clamp(15rem,30vw,22rem)] items-center justify-center rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white p-[clamp(1.25rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/partners/locci.png"
+                alt="Locci — prodotti per l’allevamento e l’agricoltura"
+                loading="lazy"
+                class="h-[clamp(3.5rem,7vw,6rem)] w-auto object-contain"
+                width="312"
+                height="130"
+              />
+            </li>
+            <li
+              class="flex w-[clamp(15rem,30vw,22rem)] items-center justify-center rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white p-[clamp(1.25rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/partners/bar-la-mansio.png"
+                alt="Bar La Mansio — San Rocco a Pilli"
+                loading="lazy"
+                class="h-[clamp(4.5rem,9vw,7.5rem)] w-auto object-contain"
+                width="393"
+                height="400"
+              />
+            </li>
+            <li
+              class="flex w-[clamp(15rem,30vw,22rem)] items-center justify-center rounded-[clamp(1rem,1.6vw,1.75rem)] bg-white p-[clamp(1.25rem,2.5vw,2.5rem)]"
+            >
+              <img
+                src="img/partners/fale.png"
+                alt="Fale"
+                loading="lazy"
+                class="h-[clamp(3.5rem,7vw,6rem)] w-auto object-contain"
+                width="437"
+                height="256"
+              />
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      id="site-footer"
+      class="bg-ink py-[clamp(2.5rem,5vw,5rem)] pb-[clamp(7.5rem,10vw,9rem)] text-gray"
+    >
+      <div
+        class="mx-auto flex max-w-shell flex-col gap-[clamp(1.5rem,2.5vw,2.5rem)] px-gutter md:flex-row md:items-end md:justify-between"
+      >
+        <div>
+          <img
+            src="img/logo-white.png"
+            alt="E Ti Vengo a Cercare — Siena Music Contest"
+            class="h-[clamp(4.5rem,10vw,9rem)] w-auto"
+            width="285"
+            height="108"
+            loading="lazy"
+          />
+          <p
+            class="mt-[clamp(0.75rem,1.5vw,1.25rem)] text-fine uppercase tracking-wide"
+          >
+            Edizione 2026 — <span class="text-yellow">Siena</span>
+          </p>
+        </div>
+        <div class="text-fine">
+          <p class="font-medium text-white">
+            28 dicembre 2026 — Teatro dei Rinnovati, Siena
+          </p>
+          <p class="mt-1">
+            Biglietti su prenotazione — donazione minima 15 €
+          </p>
+        </div>
+      </div>
+      <div
+        class="mx-auto mt-[clamp(2rem,4vw,3.5rem)] flex max-w-shell flex-col gap-3 border-t border-white/10 px-gutter pt-[clamp(1.25rem,2vw,2rem)] sm:flex-row sm:items-center sm:justify-between"
+      >
+        <p class="text-fine">
+          Design e sviluppo
+          <a
+            href="https://www.guidosquillace.it"
+            target="_blank"
+            rel="noopener"
+            class="font-medium text-white underline decoration-white/30 underline-offset-4 transition hover:text-yellow hover:decoration-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+            >Guido Squillace</a
+          >
+        </p>
+        <p class="text-fine">
+          <a
+            href="docs/privacy.pdf"
+            target="_blank"
+            rel="noopener"
+            class="font-medium text-white underline decoration-white/30 underline-offset-4 transition hover:text-yellow hover:decoration-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+            >Informativa privacy</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <div
+      id="ticket-bar"
+      class="invisible fixed inset-x-0 bottom-0 z-50 translate-y-full border-t-2 border-ink/20 bg-yellow transition-transform duration-300 motion-reduce:transition-none"
+    >
+      <div
+        class="mx-auto flex max-w-shell flex-col items-center justify-between gap-[clamp(0.6rem,1vw,1.25rem)] px-gutter py-[clamp(0.6rem,1vw,1rem)] sm:flex-row"
+      >
+        <p
+          class="text-center font-display text-fine font-black uppercase leading-tight tracking-tight text-ink sm:text-left sm:text-head"
+        >
+          Prenota ora il tuo biglietto
+        </p>
+        <div
+          class="flex w-full items-center justify-center gap-[clamp(0.5rem,0.9vw,0.85rem)] sm:w-auto"
+        >
+          <a
+            href="#biglietti"
+            class="inline-flex min-h-[44px] flex-1 items-center justify-center whitespace-nowrap rounded-full border-2 border-ink px-[clamp(0.9rem,1.6vw,1.75rem)] py-[clamp(0.5rem,0.7vw,0.8rem)] text-fine font-bold uppercase tracking-[0.15em] text-ink transition hover:bg-ink hover:text-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink sm:flex-none"
+            >Come fare</a
+          >
+          <a
+            href="https://wa.me/39335459547?text=Salve%2C%20vorrei%20prenotare%20i%20biglietti%20per%20E%20Ti%20Vengo%20a%20Cercare%202026.%20Nominativi%3A%20"
+            target="_blank"
+            rel="noopener"
+            class="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-ink px-[clamp(0.9rem,1.6vw,1.75rem)] py-[clamp(0.5rem,0.7vw,0.8rem)] text-fine font-bold uppercase tracking-[0.15em] text-white transition hover:bg-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-ink sm:flex-none"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              class="h-[1.5em] w-[1.5em] shrink-0"
+            >
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            Scrivi su WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="lightbox"
+      class="fixed inset-0 z-[100] hidden items-center justify-center bg-ink/95 p-[clamp(1rem,4vw,4rem)] backdrop-blur-md"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Galleria immagini"
+    >
+      <button
+        type="button"
+        data-lightbox-close
+        aria-label="Chiudi"
+        class="absolute right-[clamp(1rem,3vw,2.5rem)] top-[clamp(1rem,3vw,2.5rem)] flex h-12 w-12 items-center justify-center rounded-full bg-white/10 text-2xl text-white transition hover:bg-yellow hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+      >
+        ✕
+      </button>
+      <button
+        type="button"
+        data-lightbox-prev
+        aria-label="Immagine precedente"
+        class="absolute left-[clamp(0.5rem,2vw,2rem)] flex h-12 w-12 items-center justify-center rounded-full bg-white/10 text-2xl text-white transition hover:bg-yellow hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+      >
+        ‹
+      </button>
+      <button
+        type="button"
+        data-lightbox-next
+        aria-label="Immagine successiva"
+        class="absolute right-[clamp(0.5rem,2vw,2rem)] flex h-12 w-12 items-center justify-center rounded-full bg-white/10 text-2xl text-white transition hover:bg-yellow hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+      >
+        ›
+      </button>
+      <figure
+        class="flex max-h-full max-w-[min(90rem,92vw)] flex-col items-center gap-4"
+      >
+        <img
+          id="lightbox-img"
+          src=""
+          alt=""
+          class="max-h-[80svh] w-auto rounded-[clamp(0.85rem,1.5vw,1.5rem)] shadow-2xl shadow-black/60"
+        />
+        <figcaption
+          id="lightbox-cap"
+          class="text-fine font-medium uppercase tracking-wide text-white/80"
+        ></figcaption>
+      </figure>
+    </div>
+
+    <script>
+      const ticketBar = document.getElementById("ticket-bar");
+      if (ticketBar) {
+        const ticketSection = document.getElementById("biglietti");
+        const hiddenBar = ["invisible", "translate-y-full"];
+        let pastHero = false;
+        let readingTickets = false;
+        const syncTicketBar = () => {
+          const hide = !pastHero || readingTickets;
+          hiddenBar.forEach((c) => ticketBar.classList.toggle(c, hide));
+        };
+        const onTicketScroll = () => {
+          pastHero = window.scrollY > window.innerHeight * 0.6;
+          syncTicketBar();
+        };
+        onTicketScroll();
+        window.addEventListener("scroll", onTicketScroll, { passive: true });
+        if (ticketSection && "IntersectionObserver" in window) {
+          new IntersectionObserver(
+            (entries) => {
+              readingTickets = entries[0].isIntersecting;
+              syncTicketBar();
+            },
+            { threshold: 0.15 },
+          ).observe(ticketSection);
+        }
+      }
+
+      const siteHeader = document.getElementById("site-header");
+      const headerScrolled = [
+        "bg-ink/80",
+        "backdrop-blur-md",
+        "shadow-lg",
+        "shadow-black/30",
+      ];
+      const onScroll = () => {
+        const scrolled = window.scrollY > 40;
+        headerScrolled.forEach((c) => siteHeader.classList.toggle(c, scrolled));
+      };
+      onScroll();
+      window.addEventListener("scroll", onScroll, { passive: true });
+
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      const wavePath = (() => {
+        const w = 2880,
+          h = 100,
+          period = 480,
+          amp = 22,
+          base = 44,
+          step = 24;
+        let d = "M0," + base;
+        for (let x = 0; x <= w; x += step) {
+          const y = base + amp * Math.sin((2 * Math.PI * x) / period);
+          d += " L" + x + "," + y.toFixed(1);
+        }
+        d += " L" + w + "," + h + " L0," + h + " Z";
+        return d;
+      })();
+
+      const boundaries = [
+        { before: "marquee", prev: "#0a0a0a", next: "#eae33a" },
+        { before: "finalisti", prev: "#eae33a", next: "#e85321" },
+        { before: "biglietti", prev: "#e85321", next: "#155da2" },
+        { before: "contest", prev: "#155da2", next: "#0a0a0a" },
+        { before: "premi", prev: "#0a0a0a", next: "#e85321" },
+        { before: "gallery", prev: "#e85321", next: "#0a0a0a" },
+        { before: "visibilita", prev: "#0a0a0a", next: "#155da2" },
+        { before: "iscrizioni", prev: "#155da2", next: "#eae33a" },
+        { before: "partner", prev: "#eae33a", next: "#0a0a0a" },
+      ];
+
+      boundaries.forEach(({ before, prev, next }, i) => {
+        const target = document.getElementById(before);
+        if (!target) return;
+        const divider = document.createElement("div");
+        divider.setAttribute("aria-hidden", "true");
+        divider.style.cssText =
+          "position:relative;overflow:hidden;line-height:0;background:" +
+          prev +
+          ";height:clamp(1.5rem,5vw,5.5rem)";
+        const speed = 13 + (i % 3) * 4;
+        divider.innerHTML =
+          '<svg preserveAspectRatio="none" viewBox="0 0 2880 100" style="position:absolute;bottom:-1px;left:0;width:200%;height:100%;' +
+          (reduceMotion
+            ? ""
+            : "animation:wave " + speed + "s linear infinite") +
+          '"><path d="' +
+          wavePath +
+          '" fill="' +
+          next +
+          '"/></svg>';
+        target.parentNode.insertBefore(divider, target);
+      });
+
+      document.querySelectorAll("[data-video]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.getAttribute("data-video");
+          const iframe = document.createElement("iframe");
+          iframe.src =
+            "https://www.youtube-nocookie.com/embed/" +
+            id +
+            "?autoplay=1&rel=0";
+          iframe.title = btn.getAttribute("aria-label") || "Video YouTube";
+          iframe.allow =
+            "autoplay; encrypted-media; picture-in-picture; fullscreen";
+          iframe.allowFullscreen = true;
+          iframe.className = "absolute inset-0 h-full w-full";
+          btn.replaceWith(iframe);
+        });
+      });
+
+      document.querySelectorAll("[data-marquee]").forEach((track) => {
+        track.innerHTML += track.innerHTML;
+        Array.from(track.children)
+          .slice(track.children.length / 2)
+          .forEach((clone) => {
+            clone.setAttribute("aria-hidden", "true");
+            clone
+              .querySelectorAll("button")
+              .forEach((b) => b.setAttribute("tabindex", "-1"));
+          });
+      });
+
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxCap = document.getElementById("lightbox-cap");
+      const slides = [];
+      const slideIndex = new Map();
+      document.querySelectorAll("[data-gallery-item]").forEach((item) => {
+        const full = item.dataset.full;
+        if (!slideIndex.has(full)) {
+          slideIndex.set(full, slides.length);
+          slides.push({
+            full,
+            alt: item.querySelector("img")?.alt || "",
+            caption: item.dataset.caption || "",
+          });
+        }
+        item.addEventListener("click", () =>
+          openLightbox(slideIndex.get(full)),
+        );
+      });
+      let currentIndex = 0;
+      let lastFocused = null;
+
+      const showItem = (index) => {
+        currentIndex = (index + slides.length) % slides.length;
+        const slide = slides[currentIndex];
+        lightboxImg.src = slide.full;
+        lightboxImg.alt = slide.alt;
+        lightboxCap.textContent = slide.caption;
+      };
+
+      const openLightbox = (index) => {
+        lastFocused = document.activeElement;
+        showItem(index);
+        lightbox.classList.remove("hidden");
+        lightbox.classList.add("flex");
+        document.body.style.overflow = "hidden";
+        lightbox.querySelector("[data-lightbox-close]").focus();
+      };
+
+      const closeLightbox = () => {
+        lightbox.classList.add("hidden");
+        lightbox.classList.remove("flex");
+        document.body.style.overflow = "";
+        if (lastFocused) lastFocused.focus();
+      };
+
+      lightbox
+        .querySelector("[data-lightbox-close]")
+        .addEventListener("click", closeLightbox);
+      lightbox
+        .querySelector("[data-lightbox-prev]")
+        .addEventListener("click", () => showItem(currentIndex - 1));
+      lightbox
+        .querySelector("[data-lightbox-next]")
+        .addEventListener("click", () => showItem(currentIndex + 1));
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (lightbox.classList.contains("hidden")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") showItem(currentIndex - 1);
+        if (e.key === "ArrowRight") showItem(currentIndex + 1);
+      });
+
+      if (!reduceMotion && window.matchMedia("(hover: hover)").matches) {
+        const MAX = 9;
+        document.querySelectorAll("[data-tilt]").forEach((card) => {
+          card.addEventListener("pointermove", (e) => {
+            const r = card.getBoundingClientRect();
+            const px = (e.clientX - r.left) / r.width - 0.5;
+            const py = (e.clientY - r.top) / r.height - 0.5;
+            card.style.transform =
+              "rotateX(" +
+              (-py * MAX).toFixed(2) +
+              "deg) rotateY(" +
+              (px * MAX).toFixed(2) +
+              "deg) translateY(-6px) scale(1.025)";
+          });
+          card.addEventListener("pointerleave", () => {
+            card.style.transform = "";
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
