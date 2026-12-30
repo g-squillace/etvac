@@ -7,19 +7,19 @@
         "rule": "broken-image",
         "value": "*",
         "files": [
-          "archive/index-2026-iscrizioni.html"
+          "archive/*.html"
         ],
-        "createdAt": "2026-12-04T09:04:32.195Z",
-        "reason": "Claude: frozen snapshot of the pre-close page, kept only so the 2027 edition can lift the entry form back out; never published (netlify.toml serves site/ only)"
+        "createdAt": "2026-12-30T13:24:58.170Z",
+        "reason": "Claude: frozen snapshots of pages as they shipped, kept only so a later edition can lift sections back out; never published (netlify.toml serves site/ only) and they must not be edited"
       },
       {
         "rule": "flat-type-hierarchy",
         "value": "*",
         "files": [
-          "archive/index-2026-iscrizioni.html"
+          "archive/*.html"
         ],
-        "createdAt": "2026-12-04T09:04:32.220Z",
-        "reason": "Claude: frozen snapshot, same reason; it must stay byte-identical to the shipped 2026 page"
+        "createdAt": "2026-12-30T13:24:58.187Z",
+        "reason": "Claude: same frozen snapshots; the type scale is the one that shipped and changing it would defeat the archive"
       }
     ]
   }
